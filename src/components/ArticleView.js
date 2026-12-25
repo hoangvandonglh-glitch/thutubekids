@@ -90,7 +90,7 @@ export default function ArticleView({ article }) {
 
       <SiteHeader />
 
-      <nav className="breadcrumb-nav" aria-label="Breadcrumb">
+      <nav className="breadcrumb-nav" aria-label="Breadcrumb" data-no-auto-ads="all">
         <div className="breadcrumb-inner">
           <Link href="/" className="breadcrumb-link">🏠 Home</Link>
           <span className="breadcrumb-sep">›</span>
@@ -102,17 +102,17 @@ export default function ArticleView({ article }) {
 
       <main className="info-container">
         <article className="info-card">
-          <h1 className="info-title">{article.h1}</h1>
-          <p className="prose-meta">
+          <h1 className="info-title" data-no-auto-ads="all">{article.h1}</h1>
+          <p className="prose-meta" data-no-auto-ads="all">
             By {SITE_NAME} · Updated {updated} · Age {article.ageRange}
           </p>
-          <div className="prose-answer">
+          <div className="prose-answer" data-no-auto-ads="all">
             <Markdown source={quickAnswer} />
           </div>
 
           {article.videos.map((video) => (
             <figure key={video.id} className="prose-video">
-              <div className="video-player-wrap">
+              <div className="video-player-wrap" data-no-auto-ads="all">
                 <iframe
                   src={`https://www.youtube-nocookie.com/embed/${video.id}?rel=0&playsinline=1`}
                   title={video.label}

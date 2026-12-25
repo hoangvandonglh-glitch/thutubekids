@@ -61,7 +61,7 @@ export default function CategoryView({ category, page = 1 }) {
 
       <SiteHeader />
 
-      <nav className="breadcrumb-nav" aria-label="Breadcrumb" style={{ maxWidth: '1400px', margin: '0 auto', padding: '12px 24px' }}>
+      <nav className="breadcrumb-nav" aria-label="Breadcrumb" data-no-auto-ads="all" style={{ maxWidth: '1400px', margin: '0 auto', padding: '12px 24px' }}>
         <div className="breadcrumb-inner">
           <Link href="/" className="breadcrumb-link">🏠 Home</Link>
           <span className="breadcrumb-sep">›</span>
@@ -77,7 +77,7 @@ export default function CategoryView({ category, page = 1 }) {
         </div>
       </nav>
 
-      <section className="category-hero-section" style={{ maxWidth: '1400px', margin: '0 auto', padding: '16px 24px 28px' }}>
+      <section className="category-hero-section" data-no-auto-ads="all" style={{ maxWidth: '1400px', margin: '0 auto', padding: '16px 24px 28px' }}>
         <div style={{
           background: 'white',
           borderRadius: '24px',

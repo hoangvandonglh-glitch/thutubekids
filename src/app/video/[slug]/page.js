@@ -7,6 +7,9 @@ import SiteHeader from '@/components/SiteHeader';
 import { getAllVideos, getCategoryBySlug, getRelatedVideos, getVideoBySlug, isIndexable } from '@/data/videos';
 import { NOINDEX, SITE_NAME, SITE_URL, breadcrumbSchema, isoDuration, videoDescription, videoTitle } from '@/lib/seo';
 
+// Every video is known at build time, so an unknown slug gets the static 404 page.
+export const dynamicParams = false;
+
 // Pre-generate all video pages at build time using slug
 export function generateStaticParams() {
   return getAllVideos().map((v) => ({ slug: v.slug }));
@@ -100,7 +103,7 @@ export default async function VideoPage({ params }) {
       <SiteHeader />
 
       {/* Breadcrumb Navigation */}
-      <nav className="breadcrumb-nav" aria-label="Breadcrumb">
+      <nav className="breadcrumb-nav" aria-label="Breadcrumb" data-no-auto-ads="all">
         <div className="breadcrumb-inner">
           <Link href="/" className="breadcrumb-link">🏠 Home</Link>
           <span className="breadcrumb-sep">›</span>
@@ -110,7 +113,7 @@ export default async function VideoPage({ params }) {
         </div>
       </nav>
 
-      <div className="video-page-top-ad">
+      <div className="video-page-top-ad" data-no-auto-ads="all">
         <AdBanner format="top-leaderboard" />
       </div>
 
@@ -118,7 +121,7 @@ export default async function VideoPage({ params }) {
       <main className="video-page-main">
         <article className="video-page-left">
           {/* Video Player: the no-cookie domain sets no cookies until playback starts */}
-          <div className="video-player-wrap">
+          <div className="video-player-wrap" data-no-auto-ads="all">
             <iframe
               src={`https://www.youtube-nocookie.com/embed/${video.youtubeId}?rel=0&playsinline=1`}
               title={video.title}
@@ -134,15 +137,15 @@ export default async function VideoPage({ params }) {
           {/* Video Article Details */}
           <div className="video-details">
             {video.badge && (
-              <div className="video-header-top">
+              <div className="video-header-top" data-no-auto-ads="all">
                 <span className="video-page-badge">{video.badge}</span>
               </div>
             )}
 
-            <h1 className="video-page-title" lang={titleLang}>{video.title}</h1>
+            <h1 className="video-page-title" lang={titleLang} data-no-auto-ads="all">{video.title}</h1>
 
             {/* Metadata Bar */}
-            <div className="video-page-meta">
+            <div className="video-page-meta" data-no-auto-ads="all">
               <div className="video-page-channel">
                 <span className="channel-icon">📺</span>
                 <span className="channel-name">{video.channel}</span>
@@ -154,7 +157,7 @@ export default async function VideoPage({ params }) {
               </div>
             </div>
 
-            <div className="video-page-divider" />
+            <div className="video-page-divider" data-no-auto-ads="all" />
 
             {/* 1. Description */}
             <section className="video-article-section">

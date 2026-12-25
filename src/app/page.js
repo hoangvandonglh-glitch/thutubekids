@@ -83,7 +83,7 @@ export default function HomePage() {
       <div className="bg-blob bg-blob-3" aria-hidden="true" />
 
       <HomeBrowser firstPage={videos.slice(0, ITEMS_PER_PAGE).map(toCard)} total={videos.length}>
-        <section className="categories-section">
+        <section className="categories-section" data-no-auto-ads="all">
           <h1 className="home-title">Kids Songs, Nursery Rhymes &amp; Learning Videos</h1>
           <p className="home-intro">
             Sing, dance and learn with videos from Super Simple Songs, CoComelon, Pinkfong and other
@@ -100,7 +100,7 @@ export default function HomePage() {
           </nav>
         </section>
 
-        <section className="featured-section">
+        <section className="featured-section" data-no-auto-ads="all">
           <h2 className="section-title">🔥 Featured Videos</h2>
           <div className="featured-grid">
             <FeaturedTile video={main} large />
