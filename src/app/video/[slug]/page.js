@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import AdBanner from '@/components/AdBanner';
+import Markdown from '@/components/Markdown';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
 import { getAllVideos, getCategoryBySlug, getRelatedVideos, getVideoBySlug, isIndexable } from '@/data/videos';
@@ -201,6 +202,12 @@ export default async function VideoPage({ params }) {
                   </div>
                   <pre className="lyrics-content">{video.lyrics}</pre>
                 </div>
+              </section>
+            )}
+
+            {video.article && (
+              <section className="video-article-section">
+                <Markdown source={video.article} />
               </section>
             )}
 

@@ -18,20 +18,20 @@ export default function ParentGuidePage() {
     >
       <div className="age-guide-grid">
         <div className="age-card">
-          <div className="age-badge">Ages 0 to 2</div>
-          <h3>Explore &amp; Move Together</h3>
-          <p className="age-rec">Recommended: 15–30 min max, with a parent</p>
+          <div className="age-badge">Under 2</div>
+          <h3>Sing &amp; Play Without Screens</h3>
+          <p className="age-rec">WHO advice: no screen time for babies and 1-year-olds</p>
           <ul className="age-tips">
-            <li>Focus on high-contrast gentle melodies (e.g. Twinkle Twinkle, Skidamarink)</li>
-            <li>Avoid rapid jump cuts or loud sound effects</li>
-            <li>Sing and clap along so the child connects video sounds to your warm voice</li>
+            <li>Sing to your child face to face (for example Twinkle Twinkle or Skidamarink)</li>
+            <li>Use the words and activity ideas on our pages to play without the video</li>
+            <li>Clap, rock and point so your child links the words to your voice and actions</li>
           </ul>
         </div>
 
         <div className="age-card">
           <div className="age-badge" style={{ background: '#D1FAE5', color: '#065F46' }}>Ages 2 to 5</div>
           <h3>Language &amp; Social Routines</h3>
-          <p className="age-rec">Recommended: Up to 1 hour daily</p>
+          <p className="age-rec">At age 2 to 4: no more than 1 hour daily, and less is better</p>
           <ul className="age-tips">
             <li>Choose songs that model hygiene and morning habits (e.g. Brush Your Teeth, Clean Up)</li>
             <li>Pause and ask predictive questions: &quot;What animal do you think comes next?&quot;</li>
@@ -50,6 +50,14 @@ export default function ParentGuidePage() {
           </ul>
         </div>
       </div>
+
+      <p className="info-source">
+        Advice for children under 5 comes from the{' '}
+        <a href="https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more" target="_blank" rel="noopener noreferrer">
+          World Health Organization
+        </a>
+        . Suggestions for older children are our own.
+      </p>
 
       <div className="info-content-block">
         <h2 className="info-section-heading">🌟 3 Gold Rules for Co-Viewing</h2>

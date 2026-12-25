@@ -1,3 +1,4 @@
+import { SECTIONS, articlePath, getArticles } from '@/data/articles';
 import { categoryDetails, getAllVideos, getIndexableVideos, getVideoTimestamp } from '@/data/videos';
 import { SITE_URL } from '@/lib/seo';
 
@@ -24,6 +25,10 @@ export default function sitemap() {
       url: `${SITE_URL}/category/${slug}`,
       lastModified: newest(videos.filter((v) => v.category === slug)),
     })),
+    ...Object.keys(SECTIONS)
+      .filter((section) => getArticles(section).length)
+      .map((section) => ({ url: `${SITE_URL}/${section}`, lastModified: PAGES_UPDATED })),
+    ...getArticles().map((a) => ({ url: `${SITE_URL}${articlePath(a)}`, lastModified: a.updated })),
     ...getIndexableVideos().map((v) => ({
       url: `${SITE_URL}/video/${v.slug}`,
       lastModified: VIDEO_NOTES_UPDATED,

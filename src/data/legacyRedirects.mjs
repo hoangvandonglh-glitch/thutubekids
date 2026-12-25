@@ -6,16 +6,6 @@
 // - No related content (coloring pages, drawing guides, PDFs, tags) -> not
 //   listed on purpose: they stay 404, unrelated redirects count as soft 404s.
 const legacySlugsByDestination = {
-  '/video/the-bath-song-cocomelon': [
-    'wash-your-bum-bum-tiktok',
-    'wash-your-bum-bum-song',
-  ],
-  '/video/juan-y-julia-canciones-infantiles-la-vaca-lola-dave-and-ava-en-espanol': [
-    'lola-the-cow-and-more-baby-song',
-  ],
-  '/video/top-20-back-to-school-songs-learn-and-sing-abcs-more-super-simples-20th-anniversary': [
-    'first-day-of-school-song-chuchutv',
-  ],
   '/video/baby-shark-dance': [
     'cocomelon-baby-shark-song-and-lyrics-nursery-rhymes',
     'baby-shark-submarine-more-nursery-rhymes-kids-songs-cocomelon',
@@ -66,7 +56,9 @@ const legacySlugsByDestination = {
     'if-youre-happy-and-you-know-it-part-2-learn-with-little-baby-bum-nursery-rhymes-for-babies',
     'si-estas-feliz-lo-sabes-cocomelon-tv',
   ],
-  '/video/hello-song-for-kids': ['hello-hello-how-are-you'],
+  '/video/hello-song-for-kids': [
+    'hello-hello-how-are-you',
+  ],
   '/video/the-abc-alphabet-song': [
     'the-alphabet-song-lyrics',
     'cocomelon-the-abc-song-and-lyrics',
@@ -86,9 +78,6 @@ const legacySlugsByDestination = {
     'rain-rain-go-away-song-lyrics',
     'cocomelon-rain-rain-go-away-song-and-lyrics',
     'why-cocomelons-rain-rain-go-away-dominates-kids-rain-songs-in-2024-2026',
-  ],
-  '/video/rock-a-bye-baby-baby-elephant-lullabies-cocomelon-nursery-rhymes-kids-songs': [
-    'rock-a-bye-baby-lyrics',
   ],
   '/video/home-sweet-home-big-brother-codys-house-tour-cocomelon-nursery-rhymes-kids-songs': [
     'home-sweet-home-song-cocomelon',
@@ -163,7 +152,6 @@ const legacySlugsByDestination = {
   ],
   '/category/nursery-rhymes': [
     'nursery-rhymes',
-    'going-to-the-forest-song',
     'the-seasons-song',
     'were-going-on-a-rocket-ship',
     'lets-go-camping-song',
@@ -203,16 +191,65 @@ const legacySlugsByDestination = {
     'kick-bounce-and-play-sports-ball-song-abc-kid-tv',
     'lets-get-moving-fun-sports-song-for-kids',
   ],
-  '/category/animals': ['learn-about-sea-animals-for-kids'],
+  '/category/animals': [
+    'learn-about-sea-animals-for-kids',
+  ],
   '/category/stories': [
-    'the-tortoise-and-the-hare-lyrics',
-    'the-country-mouse-and-the-city-mouse',
     'bedtime-stories',
     'bedtime-stories-for-kids',
     'funny-stories-about-friendship-and-school',
   ],
-  '/contact': ['contact-us'],
-  '/privacy': ['privacy-policy'],
+  '/contact': [
+    'contact-us',
+  ],
+  '/privacy': [
+    'privacy-policy',
+  ],
+  '/songs/wash-your-bum-bum': [
+    'wash-your-bum-bum-tiktok',
+    'wash-your-bum-bum-song',
+  ],
+  '/songs/cocomelon': [
+    'cocomelon-nursery-rhymes',
+    'top-50-video-cocomelon-popular-cocomelon-nursery-rhymes-on-youtube',
+    'top-15-best-cocomelon-songs-lyrics',
+    'nursery-rhymes/cocomelon',
+    'the-most-popular-video-cocomelon-song',
+    'nursery-rhymes/cocomelon/page/2',
+    'nursery-rhymes/cocomelon-en-espanol',
+  ],
+  '/songs/going-to-the-forest': [
+    'going-to-the-forest-song',
+    'in-the-forest-we-go-nursery-rhymes-for-kids',
+  ],
+  '/songs/lola-the-cow': [
+    'lola-the-cow-and-more-baby-song',
+  ],
+  '/stories/the-tortoise-and-the-hare': [
+    'the-tortoise-and-the-hare-lyrics',
+  ],
+  '/songs/first-day-of-school': [
+    'first-day-of-school-song-chuchutv',
+  ],
+  '/songs/dave-and-ava': [
+    'dave-and-ava-nursery-rhymes-lyrics',
+  ],
+  '/songs/musical-instruments-song': [
+    'musical-instruments-song-cocomelon-lyrics',
+  ],
+  '/songs/blue-whale-song': [
+    'blue-whale-nursery-rhyme-song',
+  ],
+  '/songs/the-lunch-song': [
+    'cocomelon-the-lunch-song-and-lyrics-nursery-rhymes-kids-songs',
+  ],
+  '/stories/the-country-mouse-and-the-city-mouse': [
+    'the-country-mouse-and-the-city-mouse',
+  ],
+  '/songs/rock-a-bye-baby': [
+    'rock-a-bye-baby-lyrics',
+    'video/rock-a-bye-baby-baby-elephant-lullabies-cocomelon-nursery-rhymes-kids-songs',
+  ],
 };
 
 // Evaluated last, so the exact matches above always win.

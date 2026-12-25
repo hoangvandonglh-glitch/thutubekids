@@ -2560,3 +2560,36 @@ a.category-btn {
 }
 
 
+
+/* ---- Articles (Markdown from /content) ---- */
+.prose { line-height: 1.75; color: var(--text-dark); overflow-wrap: break-word; }
+.prose h2 { font-size: 1.35rem; margin: 28px 0 10px; color: var(--primary-dark); }
+.prose h3 { font-size: 1.08rem; margin: 20px 0 6px; }
+.prose p { margin: 0 0 14px; }
+.prose ul, .prose ol { margin: 0 0 16px; padding-left: 22px; }
+.prose li { margin-bottom: 6px; }
+.prose a, .prose-related a { color: var(--primary); font-weight: 700; }
+.prose blockquote { margin: 0 0 16px; padding: 10px 16px; border-left: 4px solid var(--secondary); background: var(--bg-main); }
+.prose-verse { white-space: pre-wrap; font-family: inherit; background: var(--bg-main); border-radius: 14px; padding: 16px 18px; margin: 0 0 16px; }
+.prose-table { overflow-x: auto; margin: 0 0 18px; }
+.prose-table table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+.prose-table th, .prose-table td { border: 1px solid #E5E7EB; padding: 8px 10px; text-align: left; vertical-align: top; }
+.prose-table th { background: var(--bg-main); }
+.prose-meta { color: var(--text-medium); font-size: 0.9rem; margin: 6px 0 16px; }
+.prose-answer { font-size: 1.08rem; }
+.prose-video { margin: 0 0 20px; }
+.prose-video figcaption { color: var(--text-medium); font-size: 0.85rem; margin-top: 6px; }
+.prose-related ul { padding-left: 22px; line-height: 2; }
+.prose-index { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.prose-index a { display: block; padding: 14px 18px; border-radius: 16px; background: var(--bg-main); text-decoration: none; color: var(--text-dark); }
+.prose-index-title { display: block; font-weight: 800; color: var(--primary-dark); }
+.prose-index-desc { display: block; font-size: 0.92rem; color: var(--text-medium); }
+.info-source { margin: -12px 0 28px; font-size: 0.85rem; color: var(--text-medium); text-align: center; }
+.prose-index-age { display: block; font-size: 0.8rem; color: var(--text-medium); }
+
+/* The logo already links home, so phones show Songs and Stories on one row. */
+@media (max-width: 600px) {
+  .header-actions .home-link {
+    display: none;
+  }
+}

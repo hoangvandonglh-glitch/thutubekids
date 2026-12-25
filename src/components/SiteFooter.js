@@ -24,6 +24,8 @@ export default function SiteFooter() {
           <div>
             <div className="footer-col-title">📂 Categories</div>
             <ul className="footer-links">
+              <li><Link href="/songs">🎤 Song Guides</Link></li>
+              <li><Link href="/stories">📚 Story Time</Link></li>
               {categories.filter((c) => c.id !== 'all').map((c) => (
                 <li key={c.id}>
                   <Link href={`/category/${c.id}`}>{c.label}</Link>

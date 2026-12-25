@@ -1,6 +1,7 @@
 import dynamicVideosJson from './dynamic-videos.json';
 import youtubeMeta from './youtube-meta.json';
 import { editorialNotes } from './editorial';
+import { getVideoContent } from './articles';
 
 // Videos chosen and described by hand. Upload dates and durations live in
 // youtube-meta.json, keyed by YouTube id.
@@ -889,7 +890,11 @@ const SPANISH_TITLE = /canciones|espa[nñ]ol|[¡¿]/i;
 // instead of showing a made-up duration, view count or upload date.
 function enrich(video, curated) {
   const meta = youtubeMeta[video.youtubeId];
-  const notes = editorialNotes[video.slug];
+  // A file in content/videos adds a body and overrides the short notes. It also
+  // replaces the old lyrics box: any words that may be printed are in the body.
+  const content = getVideoContent(video.slug);
+  const { body, batch, check, lyricsRights, ...extra } = content || {};
+  const notes = content ? { ...editorialNotes[video.slug], ...extra, lyrics: '', article: body } : editorialNotes[video.slug];
   return {
     ...video,
     ...notes,
@@ -906,6 +911,9 @@ function enrich(video, curated) {
   };
 }
 
+// Video pages merged into an article; next.config redirects their URLs there.
+const MOVED_TO_ARTICLES = new Set(['rock-a-bye-baby-baby-elephant-lullabies-cocomelon-nursery-rhymes-kids-songs']);
+
 // The data is fixed at build time (each sync commits new JSON and redeploys),
 // so the merged list only needs to be built once per process.
 const allVideos = (() => {
@@ -914,7 +922,7 @@ const allVideos = (() => {
   return sortVideosByNewest([
     ...synced.map((v) => enrich(v, false)),
     ...videos.filter((v) => !syncedIds.has(v.youtubeId)).map((v) => enrich(v, true)),
-  ]);
+  ]).filter((v) => !MOVED_TO_ARTICLES.has(v.slug));
 })();
 
 export function getAllVideos() {

@@ -13,7 +13,9 @@ export default function SiteHeader({ children }) {
         </Link>
         {children || (
           <div className="header-actions">
-            <Link href="/" className="back-home-btn">
+            <Link href="/songs" className="back-home-btn">🎤 Songs</Link>
+            <Link href="/stories" className="back-home-btn">📚 Stories</Link>
+            <Link href="/" className="back-home-btn home-link">
               🏠 Back to Home
             </Link>
           </div>
