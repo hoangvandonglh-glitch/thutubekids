@@ -1,4 +1,4 @@
-// Children's channels whose new uploads are added by the daily sync.
+// Children's channels read by the manual sync at /admin/sync. There is no scheduled run.
 export const MONITORED_CHANNELS = [
   {
     name: 'Super Simple Songs',

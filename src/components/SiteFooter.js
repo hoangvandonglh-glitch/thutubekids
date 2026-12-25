@@ -10,8 +10,8 @@ export default function SiteFooter() {
             <div className="footer-brand-title">🌈 Thetubekids.com</div>
             <p className="footer-brand-desc">
               Songs, stories and learning videos from well-known children’s channels on YouTube,
-              with notes and activity ideas for parents. New uploads from those channels are added
-              automatically, so please watch along with younger children.
+              with notes and activity ideas for parents. Not every video has been watched by us,
+              so please watch along with younger children.
             </p>
             <div className="footer-safe-badges">
               <div className="safe-badge">🎵 Songs &amp; Rhymes</div>

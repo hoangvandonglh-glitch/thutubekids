@@ -46,8 +46,8 @@ export default function AboutPage() {
 
           <div className="pillar-item">
             <span className="pillar-icon">🔄</span>
-            <h3>New Uploads</h3>
-            <p>Once a day the site adds recent uploads from a fixed list of children’s channels. This step is automatic, so nobody has watched these videos in advance. Their pages say so.</p>
+            <h3>Videos Without Notes</h3>
+            <p>Other videos were added from the uploads of a fixed list of children’s channels, and nobody watched them in advance. Their pages say so. New uploads are no longer added automatically.</p>
           </div>
 
           <div className="pillar-item">

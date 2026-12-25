@@ -54,11 +54,11 @@ export default function AdminSyncPage() {
         <div className="info-card">
           <div className="info-hero">
             <span className="info-hero-badge" style={{ background: '#EDE9FE', color: '#5B21B6' }}>
-              ⚡ Vercel Cron Job
+              ⚡ Manual Sync
             </span>
-            <h1 className="info-title">Automated Video Synchronization</h1>
+            <h1 className="info-title">Video Synchronization</h1>
             <p className="info-subtitle">
-              This dashboard powers the automated discovery, oEmbed embeddability verification, and publishing of new videos from the channels in src/data/channels.js.
+              This dashboard finds new videos from the channels in src/data/channels.js, checks that they can be embedded through oEmbed, and publishes them.
             </p>
           </div>
 
@@ -70,7 +70,7 @@ export default function AdminSyncPage() {
                   Manual Sync Execution
                 </h2>
                 <p style={{ margin: 0, color: '#4B5563', fontSize: '0.95rem' }}>
-                  Test the sync engine immediately without waiting for the daily 08:00 UTC Vercel Cron trigger.
+                  The daily schedule is turned off. New videos are added only when you press this button.
                 </p>
               </div>
 
@@ -149,13 +149,13 @@ export default function AdminSyncPage() {
           <div className="info-grid-2">
             <div className="info-box-highlight">
               <div className="info-box-icon">⏰</div>
-              <h2 className="info-box-title">Vercel Cron Schedule</h2>
+              <h2 className="info-box-title">Automatic Schedule: Off</h2>
               <p className="info-box-desc">
-                Configured in <code style={{ background: '#E5E7EB', padding: '2px 6px', borderRadius: '4px' }}>vercel.json</code> to trigger automatically:
+                To turn it on again, add a cron entry for this path to <code style={{ background: '#E5E7EB', padding: '2px 6px', borderRadius: '4px' }}>vercel.json</code>:
               </p>
               <div style={{ marginTop: '10px', background: '#F3F4F6', padding: '10px 14px', borderRadius: '8px', fontSize: '0.85rem', fontFamily: 'monospace' }}>
                 Path: /api/cron/sync-videos<br />
-                Schedule: 0 8 * * * (Daily at 08:00 UTC)
+                Example schedule: 0 8 * * * (daily at 08:00 UTC)
               </div>
             </div>
 

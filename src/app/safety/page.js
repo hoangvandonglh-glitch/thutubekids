@@ -5,7 +5,7 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata = pageMetadata({
   title: 'Safety Policy: How Videos Are Chosen',
   description:
-    'How videos get onto Thetubekids.com, which ones are added automatically, how ads are limited for children, and how to report a video.',
+    'How videos get onto Thetubekids.com, which were added automatically, how ads are limited for children, and how to report a video.',
   path: '/safety',
 });
 
@@ -17,8 +17,8 @@ const POINTS = [
   },
   {
     icon: '🔄',
-    title: 'What Is Automatic and What Is Not',
-    text: 'Videos with notes were chosen and described individually. New uploads from the channels on our list are added automatically once a day, and nobody watches them before they appear. Their pages say that they have no notes yet.',
+    title: 'Videos With and Without Notes',
+    text: 'Videos with notes were chosen and described individually. Other videos were added automatically from the uploads of the channels on our list, and nobody watched them before they appeared. Their pages say that they have no notes yet. Automatic adding is now turned off.',
   },
   {
     icon: '🔒',
