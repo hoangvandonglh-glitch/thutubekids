@@ -22,7 +22,8 @@
   "related": [
     "/songs/the-lunch-song",
     "/songs/musical-instruments-song",
-    "/stories/the-tortoise-and-the-hare",
+    "/songs/my-daddy-song-my-mommy-song",
+    "/songs/sharing-song",
     "/video/wheels-on-the-bus"
   ],
   "check": []
@@ -40,18 +41,24 @@ CoComelon is an animated series of children’s songs. It began as a YouTube cha
 |---|---|---|
 | [Bath Song](/video/the-bath-song-cocomelon) | Washing one body part at a time | At bath time |
 | [The Lunch Song](/songs/the-lunch-song) | Foods in a lunch box | Before eating |
+| [Sick Song](/songs/sick-song) | Fever, runny nose, cough and cold | When someone is unwell |
 | [Home Sweet Home](/video/home-sweet-home-big-brother-codys-house-tour-cocomelon-nursery-rhymes-kids-songs) | Rooms of a house | Welcoming a baby |
 
 ## Family and friends
 
 | Song | What it covers | Try it |
 |---|---|---|
+| [My Daddy Song and My Mommy Song](/songs/my-daddy-song-my-mommy-song) | Things parents do | Cards and family days |
+| [Sharing Song](/songs/sharing-song) | Sharing with others | Before a playdate |
 | [Finger Family](/video/finger-family-more-classic-cocomelon-nursery-rhymes-kids-songs) | Family members on five fingers | Waiting times |
 
 ## Active play
 
 | Song | What it covers | Try it |
 |---|---|---|
+| [Soccer Song](/songs/soccer-song) | Kick, pass, dribble, score | Before a kickabout |
+| [Play Outside and Beach Song](/songs/beach-song) | Games by the sea | Summer outings |
+| [Belly Button Song](/songs/belly-button-song) | A dance from the spin-off It’s Cody Time | Movement breaks |
 | [Musical Instruments Song](/songs/musical-instruments-song) | Eight instruments in an animal band | Music time |
 
 ## Rhymes, stories and animals
@@ -60,6 +67,7 @@ CoComelon is an animated series of children’s songs. It began as a YouTube cha
 - [Humpty Dumpty Mix](/video/humpty-dumpty-mix-cocomelon-nursery-rhymes-kids-songs): the old rhyme with a new story
 - [Baa Baa Black Sheep](/video/baa-baa-black-sheep): colours and sharing
 - [Old MacDonald](/video/ol-macdonald-jj-and-bingo-meet-the-farm-animals-cocomelon-nursery-rhymes-kids-songs): names of baby animals
+- [Little Moon Song](/songs/little-moon-song): the moon, from JJ’s Animal Time
 - [The Tortoise and the Hare](/stories/the-tortoise-and-the-hare) and [The Country Mouse and the City Mouse](/stories/the-country-mouse-and-the-city-mouse): sung fables
 
 ## Where to start by age
@@ -67,8 +75,8 @@ CoComelon is an animated series of children’s songs. It began as a YouTube cha
 These are our suggestions, so follow your child’s interest.
 
 - **Age 2:** Bath Song, Finger Family, Wheels on the Bus. Short, repeating lines with actions.
-- **Ages 3 to 4:** The Lunch Song, Baa Baa Black Sheep, Old MacDonald. New words to use straight away.
-- **Age 5 and up:** Musical Instruments Song and the two fables. Rules, sorting and story order.
+- **Ages 3 to 4:** The Lunch Song, Sharing Song, Old MacDonald. New words to use straight away.
+- **Age 5 and up:** Soccer Song, Musical Instruments Song, the two fables. Rules, sorting and story order.
 
 ## Turn one song into a routine
 

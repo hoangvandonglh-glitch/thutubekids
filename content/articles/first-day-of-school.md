@@ -16,7 +16,7 @@
     }
   ],
   "related": [
-    "/songs/the-lunch-song",
+    "/songs/sharing-song",
     "/video/hello-song-for-kids",
     "/video/this-is-the-way"
   ],

@@ -79,6 +79,10 @@ const legacySlugsByDestination = {
     'cocomelon-rain-rain-go-away-song-and-lyrics',
     'why-cocomelons-rain-rain-go-away-dominates-kids-rain-songs-in-2024-2026',
   ],
+  '/songs/rock-a-bye-baby': [
+    'rock-a-bye-baby-lyrics',
+    'video/rock-a-bye-baby-baby-elephant-lullabies-cocomelon-nursery-rhymes-kids-songs',
+  ],
   '/video/home-sweet-home-big-brother-codys-house-tour-cocomelon-nursery-rhymes-kids-songs': [
     'home-sweet-home-song-cocomelon',
   ],
@@ -90,9 +94,6 @@ const legacySlugsByDestination = {
     'boo-boo-song-plus-more-baby-songs',
     'cocomelon-boo-boo-sick-song-comfort-your-child-during-illness',
   ],
-  '/video/sneezing-song-cover-your-mouth-more-healthy-habits-cocomelon-nursery-rhymes-kids-songs': [
-    'sick-song-cocomelon',
-  ],
   '/video/deck-the-halls-with-chuchu-chacha-mom-dad-christmas-songs-for-kids-in-4k-chuchu-tv': [
     'deck-the-halls-song-cocomelon',
     'fun-christmas-tree-jetpack-rescue-cocomelon-deck-the-halls-song',
@@ -103,16 +104,12 @@ const legacySlugsByDestination = {
     'experience-the-christmas-everyday-song-cocomelon-with-jjs-festive-fun',
   ],
   '/video/top-20-halloween-songs-kids-songs-super-simple-songs': [
-    'cocomelon-haunted-house-song',
     'if-youre-a-monster-and-you-know-it-halloween-songs',
     'the-skeleton-dance-halloween-song-cocomelon-nursery-rhymes',
     'five-little-pumpkins-sitting-on-a-gate',
   ],
   '/video/five-little-ducks': [
     '5-little-ducks-bath-song-cocomelon-nursery-rhymes',
-  ],
-  '/video/cinco-bomberos-canciones-infantiles-dave-and-ava-en-espanol': [
-    'five-little-firemen-dave-and-ava',
   ],
   '/video/finger-family-more-classic-cocomelon-nursery-rhymes-kids-songs': [
     'finger-family-nursery-rhymes-bob-the-train',
@@ -133,12 +130,6 @@ const legacySlugsByDestination = {
   '/video/scrubbity-rubbity-doo-wash-your-hands-face-fun-kids-hygiene-song-super-simple-songs': [
     'wash-your-hands-song-new-2023',
   ],
-  '/video/trying-different-jobs-learn-careers-with-meekah': [
-    'jobs-song-professions-song',
-  ],
-  '/video/exploring-fire-trucks-with-blippi-learn-about-vehicles-with-meekah': [
-    'here-comes-the-fire-truck-song-and-lyrics-super-simple-songs',
-  ],
   '/video/colors-song-i-see-something-blue': [
     'the-colors-song-red-chuchu-tv',
     'the-colors-song-blue-chuchu-tv',
@@ -152,20 +143,11 @@ const legacySlugsByDestination = {
   ],
   '/category/nursery-rhymes': [
     'nursery-rhymes',
-    'the-seasons-song',
-    'were-going-on-a-rocket-ship',
-    'lets-go-camping-song',
-    'skip-to-my-lou-lyrics',
-    'ring-a-ring-o-roses-lyrics',
-    'theres-a-monster-in-my-tummy',
-    'play-outside-at-the-beach-song',
-    'peek-a-boo-boo-song-lyric',
     'discover-the-hilarious-diarrhea-song-lyrics-and-fun-for-kids',
     'diarrhea-song-lyrics-parenthood',
     'peanut-butter-jelly-song',
     'hop-little-bunnies-hop-song',
     'where-has-my-little-dog-gone',
-    'hickory-dickory-dock-lyrics',
     'if-i-were-a-duck-super-simple-songs',
     'chubby-cheeks-love-all-help-all',
     'meet-the-bugs-a-fun-song-for-little-learners-abc-kid-tv',
@@ -175,10 +157,8 @@ const legacySlugsByDestination = {
     'best-good-morning-songs-for-kids-to-start-the-day-brightly',
     'banana-phone-song-a-fun-and-educational-kids',
     'im-a-little-teapot-lyrics',
-    '1-2-3-4-5-once-i-caught-a-fish-alive-lyrics',
     'the-bird-song-adventure-abc-kid-tv',
     'fall-autumn-songs-kids',
-    'this-old-man-lyrics',
     'top-10-most-food-song-for-kids',
     'yes-yes-save-the-earth-the-recycling-truck-lyrics-meaning-and-fun-recycling-activities-for-kids',
     'leapfrog-kids-froggy-friendship-song',
@@ -246,9 +226,104 @@ const legacySlugsByDestination = {
   '/stories/the-country-mouse-and-the-city-mouse': [
     'the-country-mouse-and-the-city-mouse',
   ],
-  '/songs/rock-a-bye-baby': [
-    'rock-a-bye-baby-lyrics',
-    'video/rock-a-bye-baby-baby-elephant-lullabies-cocomelon-nursery-rhymes-kids-songs',
+  '/songs/my-daddy-song-my-mommy-song': [
+    'discover-my-daddy-song-by-cocomelon-fun-nursery-rhyme-for-fathers-day',
+    'my-daddy-is-the-best-song-cocomelon-tv',
+    'the-joy-of-my-mommy-song-by-cocomelon',
+    'my-mommy-is-the-best-song-lyrics-cocomelon-nursery-rhymes',
+  ],
+  '/songs/sharing-song': [
+    'cocomelon-sharing-song-and-lyrics',
+  ],
+  '/songs/little-moon-song': [
+    'little-moon-song-cocomelon',
+  ],
+  '/songs/belly-button-song': [
+    'belly-button-dance-cocomelon',
+  ],
+  '/songs/soccer-song': [
+    'soccer-song-football-song-cocomelon',
+    'ultimate-cheat-sheet-cocomelon-soccer-song-for-kids-lyrics-activities-learning-benefits',
+  ],
+  '/songs/seasons-song': [
+    'the-seasons-song',
+  ],
+  '/songs/beach-song': [
+    'beach-song-cocomelon-lyrics',
+    'play-outside-at-the-beach-song',
+    'cocomelon-mermaid-at-the-beach-song-and-lyrics',
+  ],
+  '/songs/here-comes-the-fire-truck': [
+    'here-comes-the-fire-truck-song-and-lyrics-super-simple-songs',
+  ],
+  '/songs/jack-and-jill': [
+    'discover-jack-and-jill-fun-nursery-rhyme-with-dave-and-ava',
+    'jack-and-jill-youtube-nursery-rhymes-and-baby-songs-from-dave-and-ava',
+  ],
+  '/songs/sick-song': [
+    'sick-song-cocomelon',
+  ],
+  '/songs/going-on-a-rocket-ship': [
+    'were-going-on-a-rocket-ship',
+  ],
+  '/songs/jobs-song': [
+    'jobs-song-professions-song',
+  ],
+  '/songs/english-nursery-rhymes': [
+    '15-popular-english-nursery-rhymes-with-lyrics',
+    'explore-15-popular-english-nursery-rhymes-with-lyrics-for-children',
+  ],
+  '/songs/peek-a-boo-song': [
+    'cocomelon-peek-a-boo-song-and-lyrics',
+    'peek-a-boo-boo-song-lyric',
+  ],
+  '/songs/ring-a-ring-o-roses': [
+    'ring-a-ring-o-roses-lyrics',
+  ],
+  '/songs/london-bridge-is-falling-down': [
+    'london-bridge-is-falling-down-beach-cocomelon',
+  ],
+  '/songs/this-old-man': [
+    'this-old-man-lyrics-classic-nursery-rhyme-adventure-for-kids',
+    'this-old-man-lyrics',
+  ],
+  '/songs/hickory-dickory-dock': [
+    'hickory-dickory-dock-lyrics',
+  ],
+  '/songs/once-i-caught-a-fish-alive': [
+    '1-2-3-4-5-once-i-caught-a-fish-alive-lyrics',
+    'discover-once-i-caught-a-fish-alive-timeless-nursery-rhyme-fun',
+  ],
+  '/songs/skip-to-my-lou': [
+    'skip-to-my-lou-lyrics',
+  ],
+  '/songs/five-little-firemen': [
+    'five-little-firemen-dave-and-ava',
+  ],
+  '/songs/taekwondo-song': [
+    'taekwondo-song-cocomelon-tv',
+  ],
+  '/songs/monster-in-my-tummy': [
+    'theres-a-monster-in-my-tummy',
+  ],
+  '/songs/camping-song': [
+    'lets-go-camping-song',
+  ],
+  '/stories/the-goose-that-laid-the-golden-eggs': [
+    'short-stories-the-goose-with-the-golden-eggs',
+  ],
+  '/stories/the-fox-and-the-stork': [
+    'short-stories-the-cunning-fox-and-the-clever-stork',
+  ],
+  '/stories/the-hungry-fox-in-the-tree-trunk': [
+    'short-stories-the-hungry-fox-who-got-caught-in-the-tree-trunk',
+  ],
+  '/stories/the-hungry-mouse': [
+    'short-stories-the-hungry-mouse',
+    'tag/the-hungry-mouse-story-pdf',
+  ],
+  '/songs/haunted-house-song': [
+    'cocomelon-haunted-house-song',
   ],
 };
 
