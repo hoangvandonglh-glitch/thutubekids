@@ -1,3 +1,5 @@
+import { legacyRedirects } from './src/data/legacyRedirects.mjs';
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
@@ -8,6 +10,9 @@ const nextConfig = {
         pathname: '/vi/**',
       },
     ],
+  },
+  async redirects() {
+    return legacyRedirects;
   },
 };
 
