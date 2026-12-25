@@ -54,11 +54,11 @@ export default function AdminSyncPage() {
         <div className="info-card">
           <div className="info-hero">
             <span className="info-hero-badge" style={{ background: '#EDE9FE', color: '#5B21B6' }}>
-              ⚡ Vercel Cron Job + YouTube API
+              ⚡ Vercel Cron Job
             </span>
             <h1 className="info-title">Automated Video Synchronization</h1>
             <p className="info-subtitle">
-              This dashboard powers the automated discovery, oEmbed embeddability verification, and publishing of new safe kids videos from top official YouTube creators.
+              This dashboard powers the automated discovery, oEmbed embeddability verification, and publishing of new videos from the channels in src/data/channels.js.
             </p>
           </div>
 
@@ -66,7 +66,7 @@ export default function AdminSyncPage() {
           <div style={{ background: '#F8FAFC', padding: '28px', borderRadius: '16px', border: '1px solid #E2E8F0', marginBottom: '32px' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '16px' }}>
               <div>
-                <h2 style={{ fontFamily: "'Baloo 2', cursive", fontSize: '1.35rem', fontWeight: 800, margin: '0 0 6px 0', color: '#1F2937' }}>
+                <h2 style={{ fontFamily: 'var(--font-baloo), cursive', fontSize: '1.35rem', fontWeight: 800, margin: '0 0 6px 0', color: '#1F2937' }}>
                   Manual Sync Execution
                 </h2>
                 <p style={{ margin: 0, color: '#4B5563', fontSize: '0.95rem' }}>
@@ -109,7 +109,7 @@ export default function AdminSyncPage() {
               <div style={{ marginTop: '24px', padding: '20px', background: '#F0FDF4', border: '1px solid #86EFAC', borderRadius: '12px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '12px' }}>
                   <span style={{ fontSize: '1.5rem' }}>✅</span>
-                  <h3 style={{ margin: 0, color: '#166534', fontFamily: "'Baloo 2', cursive", fontSize: '1.2rem' }}>
+                  <h3 style={{ margin: 0, color: '#166534', fontFamily: 'var(--font-baloo), cursive', fontSize: '1.2rem' }}>
                     Sync Completed: {result.newCount} New Videos Added! (Total: {result.totalVideos})
                   </h3>
                 </div>
@@ -199,20 +199,6 @@ export default function AdminSyncPage() {
           </div>
         </div>
       </main>
-
-      <footer className="footer" style={{ marginTop: '48px' }}>
-        <div className="footer-inner">
-          <div className="footer-bottom">
-            <span className="footer-copy">
-              © 2024 thetubekids.com. Automated sync management.
-            </span>
-            <div className="footer-safe-label">
-              <span>🛡️</span>
-              <span>100% Curated &amp; Kid Safe</span>
-            </div>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }

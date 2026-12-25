@@ -65,6 +65,7 @@ export default function AdBanner({
             className="adsbygoogle"
             style={{ display: 'block', width: '100%', minHeight: '250px', ...style }}
             data-ad-client={adsenseId}
+            data-tag-for-child-directed-treatment="1"
             data-ad-slot={configuredSlot}
             data-ad-format="rectangle"
             data-full-width-responsive="false"
@@ -97,6 +98,7 @@ export default function AdBanner({
             className="adsbygoogle"
             style={{ display: 'block', width: '100%', height: '100%', minHeight: '280px', ...style }}
             data-ad-client={adsenseId}
+            data-tag-for-child-directed-treatment="1"
             data-ad-slot={configuredSlot}
             data-ad-format="rectangle"
             data-full-width-responsive="true"
@@ -133,6 +135,7 @@ export default function AdBanner({
             data-ad-layout="in-article"
             data-ad-format="fluid"
             data-ad-client={adsenseId}
+            data-tag-for-child-directed-treatment="1"
             data-ad-slot={configuredSlot}
           />
         ) : (
@@ -163,6 +166,7 @@ export default function AdBanner({
             className="adsbygoogle"
             style={{ display: 'block', width: '100%', minHeight: '90px', ...style }}
             data-ad-client={adsenseId}
+            data-tag-for-child-directed-treatment="1"
             data-ad-slot={configuredSlot}
             data-ad-format="horizontal"
             data-full-width-responsive="true"
@@ -194,6 +198,7 @@ export default function AdBanner({
           className="adsbygoogle"
           style={{ display: 'block', width: '100%', minHeight: format === 'under-player' ? '90px' : '60px', ...style }}
           data-ad-client={adsenseId}
+          data-tag-for-child-directed-treatment="1"
           data-ad-slot={configuredSlot}
           data-ad-format={adFormat}
           data-full-width-responsive={fullWidthResponsive ? 'true' : 'false'}

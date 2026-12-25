@@ -1,7 +1,9 @@
 import dynamicVideosJson from './dynamic-videos.json';
+import youtubeMeta from './youtube-meta.json';
+import { editorialNotes } from './editorial';
 
-// Curated safe kids videos from YouTube
-// All videos are pre-verified via YouTube oEmbed to guarantee 100% embeddable & active thumbnails
+// Videos chosen and described by hand. Upload dates and durations live in
+// youtube-meta.json, keyed by YouTube id.
 
 export const categories = [
   { id: 'all', label: '⭐ All Videos', emoji: '⭐' },
@@ -24,8 +26,6 @@ export const videos = [
     category: 'nursery-rhymes',
     youtubeId: 'XqZsoesa55w',
     thumbnail: 'https://img.youtube.com/vi/XqZsoesa55w/hqdefault.jpg',
-    duration: '2:17',
-    views: '13B',
     ageRange: '0-5',
     badge: '🔥 Most Viewed',
     description: 'Baby Shark Dance is the world’s most watched children song of all time! Produced by Pinkfong, this bright and bouncy animated music video features cute sea creatures and catchy choreography that toddlers, preschoolers, and families love to dance along with. Follow Baby Shark, Mommy Shark, Daddy Shark, Grandma Shark, and Grandpa Shark on their underwater ocean adventure!',
@@ -48,8 +48,6 @@ export const videos = [
     category: 'nursery-rhymes',
     youtubeId: 'e_04ZrNroTo',
     thumbnail: 'https://img.youtube.com/vi/e_04ZrNroTo/hqdefault.jpg',
-    duration: '20:04',
-    views: '5.2B',
     ageRange: '0-6',
     badge: '⭐ Popular',
     description: 'Hop aboard the bright yellow school bus with JJ, his loving family, and playful animal friends in this timeless nursery rhyme classic! As the bus travels through town, kids will explore the sights and sounds of public transport — from the wipers swishing back and forth to the horn honking, wipers swishing, and babies going wah wah wah.',
@@ -72,8 +70,6 @@ export const videos = [
     category: 'nursery-rhymes',
     youtubeId: 'yCjJyiqpAuU',
     thumbnail: 'https://img.youtube.com/vi/yCjJyiqpAuU/hqdefault.jpg',
-    duration: '1:59',
-    views: '1.8B',
     ageRange: '0-4',
     badge: '💫 Bedtime',
     description: 'A gentle, heartwarming lullaby animation created by Super Simple Songs. Perfect for quiet time, naptime, or preparing little dreamers for bed. Watch a friendly smiling star twinkle high up in the quiet midnight sky above sleepy owls and peaceful clouds, accompanied by soothing acoustic melodies.',
@@ -96,8 +92,6 @@ export const videos = [
     category: 'nursery-rhymes',
     youtubeId: 'b0NHrFNZWh0',
     thumbnail: 'https://img.youtube.com/vi/b0NHrFNZWh0/hqdefault.jpg',
-    duration: '2:37',
-    views: '320M',
     ageRange: '1-6',
     badge: '🍌 Fun Rhyme',
     description: 'Jump along with five playful little monkeys who cannot resist bouncing up and down on the mattress! But when one falls off and bumps his head, Mama calls the doctor and the doctor gives famous strict instructions: "No more monkeys jumping on the bed!" This classic counting-down song teaches basic safety rules in an entertaining, rhythmic format.',
@@ -120,8 +114,6 @@ export const videos = [
     category: 'nursery-rhymes',
     youtubeId: 'F4tHL8reNCs',
     thumbnail: 'https://img.youtube.com/vi/F4tHL8reNCs/hqdefault.jpg',
-    duration: '3:04',
-    views: '6.3B',
     ageRange: '1-5',
     badge: '⭐ Classic',
     description: 'The globally famous, playful nursery rhyme from LooLoo Kids featuring little Johny sneaking into the kitchen for sugar cubes! When Papa catches him, Johny cheekily denies eating sugar until Papa asks him to "Open your mouth!" — followed by contagious laughter: "Ha! Ha! Ha!".',
@@ -144,8 +136,6 @@ export const videos = [
     category: 'nursery-rhymes',
     youtubeId: 'MR5XSOdjKMA',
     thumbnail: 'https://img.youtube.com/vi/MR5XSOdjKMA/hqdefault.jpg',
-    duration: '2:27',
-    views: '1.2B',
     ageRange: '0-5',
     badge: '🎵 Cute Song',
     description: 'Sing along with JJ and adorable farm animals in this vibrant rendition of Baa Baa Black Sheep. Learn about sharing wool, counting three bags full, and discovering how farm animals help provide cozy clothes for the master, the dame, and the little boy who lives down the lane.',
@@ -168,8 +158,6 @@ export const videos = [
     category: 'nursery-rhymes',
     youtubeId: 'WRVsOCh907o',
     thumbnail: 'https://img.youtube.com/vi/WRVsOCh907o/hqdefault.jpg',
-    duration: '2:49',
-    views: '6.5B',
     ageRange: '0-5',
     badge: '🫧 Healthy Habit',
     description: 'Transform bath time into an exciting splashing adventure! Set to the familiar tune of Baby Shark and 1-2-3-4-5 Once I Caught a Fish Alive, JJ and his brother show kids how fun and comforting it is to wash their hair, clean their arms, scrub their toes, and play with bubble toys.',
@@ -192,8 +180,6 @@ export const videos = [
     category: 'nursery-rhymes',
     youtubeId: '9mmF8zOlh_g',
     thumbnail: 'https://img.youtube.com/vi/9mmF8zOlh_g/hqdefault.jpg',
-    duration: '2:46',
-    views: '1.4B',
     ageRange: '1-6',
     badge: '🐕 Favorite',
     description: 'There was a farmer had a dog, and Bingo was his name-o! In this beloved spelling and clapping game by Super Simple Songs, children practice letter recognition as each letter of B-I-N-G-O is replaced one by one with a rhythmic hand clap, tap, or pat.',
@@ -216,8 +202,6 @@ export const videos = [
     category: 'animals',
     youtubeId: 'OwRmivbNgQk',
     thumbnail: 'https://img.youtube.com/vi/OwRmivbNgQk/hqdefault.jpg',
-    duration: '3:41',
-    views: '450M',
     ageRange: '1-7',
     badge: '🐾 Movement',
     description: 'Stomp like elephants, jump like kangaroos, swing like monkeys, waddle like penguins, and slither like snakes! Let’s Go To The Zoo is an irresistible movement song that gets kids off the couch and acting out dynamic animal behaviors right in the living room.',
@@ -240,8 +224,6 @@ export const videos = [
     category: 'animals',
     youtubeId: 'GoSq-yZcJ-4',
     thumbnail: 'https://img.youtube.com/vi/GoSq-yZcJ-4/hqdefault.jpg',
-    duration: '3:25',
-    views: '620M',
     ageRange: '2-8',
     badge: '🌿 Safari',
     description: 'We are walking in the jungle, we are not afraid! Join curious explorers as they tiptoe through tall grass, listen closely to mysterious sounds, and encounter frogs, monkeys, toucans, and even a roaring tiger! An exciting suspenseful adventure with a friendly cheerful ending.',
@@ -264,8 +246,6 @@ export const videos = [
     category: 'animals',
     youtubeId: 'pWepfJ-8XU0',
     thumbnail: 'https://img.youtube.com/vi/pWepfJ-8XU0/hqdefault.jpg',
-    duration: '2:09',
-    views: '380M',
     ageRange: '1-6',
     badge: '🐶 Pets',
     description: 'Do you have a pet? Meet a friendly companion animal lineup: dogs that go woof, cats that go meow, mice that squeak, birds that chirp, fish that go glub glub, and a surprisingly big lion pet that roars! A sweet and comical animal sounds song designed for early learners.',
@@ -288,8 +268,6 @@ export const videos = [
     category: 'learning',
     youtubeId: '75p-N9YKqNo',
     thumbnail: 'https://img.youtube.com/vi/75p-N9YKqNo/hqdefault.jpg',
-    duration: '2:11',
-    views: '720M',
     ageRange: '2-6',
     badge: '🎓 Essential',
     description: 'The golden standard of early English literacy! KidsTV123 delivers a crystal-clear, melodious phonetic alphabet song where each letter from A to Z is distinctly pronounced at a gentle tempo, allowing young children to absorb proper English pronunciation with zero rushing.',
@@ -312,8 +290,6 @@ export const videos = [
     category: 'learning',
     youtubeId: 'DR-cfDsHCGA',
     thumbnail: 'https://img.youtube.com/vi/DR-cfDsHCGA/hqdefault.jpg',
-    duration: '2:40',
-    views: '290M',
     ageRange: '2-6',
     badge: '🧮 Math',
     description: 'Counting from 1 to 10 has never been so groovy! The Singing Walrus guides preschool and kindergarten children through counting forwards and backwards with vibrant numbers, bright graphics, and energetic funk-pop beats that make early math deeply enjoyable.',
@@ -336,8 +312,6 @@ export const videos = [
     category: 'learning',
     youtubeId: 'OEbRDtCAFdU',
     thumbnail: 'https://img.youtube.com/vi/OEbRDtCAFdU/hqdefault.jpg',
-    duration: '4:11',
-    views: '110M',
     ageRange: '2-7',
     badge: '📐 Geometry',
     description: 'Circles, squares, triangles, and rectangles come alive! Meet colorful shape characters as they show their sides, corners, and where you can spot them in everyday objects like clocks, windows, pizza slices, and doors throughout your home.',
@@ -360,8 +334,6 @@ export const videos = [
     category: 'learning',
     youtubeId: 'jYAWf8Y91hA',
     thumbnail: 'https://img.youtube.com/vi/jYAWf8Y91hA/hqdefault.jpg',
-    duration: '2:49',
-    views: '410M',
     ageRange: '1-6',
     badge: '🎨 Colors',
     description: 'Blue, yellow, red, and purple! I See Something Blue is a wonderful musical game of "I Spy" that teaches kids to spot distinct colors in the environment. Sing the call, search the room, and point out objects sharing each beautiful hue.',
@@ -384,8 +356,6 @@ export const videos = [
     category: 'learning',
     youtubeId: 'SUt8q0EKbms',
     thumbnail: 'https://img.youtube.com/vi/SUt8q0EKbms/hqdefault.jpg',
-    duration: '3:15',
-    views: '85M',
     ageRange: '2-7',
     badge: '🖐️ Anatomy',
     description: 'Head, eyes, nose, mouth, ears, hands, fingers, and toes! English Singsing provides a joyful interactive vocabulary lesson teaching little ones what each part of their body is called and what amazing things our bodies can do every single day.',
@@ -408,8 +378,6 @@ export const videos = [
     category: 'stories',
     youtubeId: 'CtP83CWOMwc',
     thumbnail: 'https://img.youtube.com/vi/CtP83CWOMwc/hqdefault.jpg',
-    duration: '8:42',
-    views: '95M',
     ageRange: '3-9',
     badge: '📖 Classic Tale',
     description: 'The timeless fable of three brother pigs who set out to build houses of straw, sticks, and solid brick. When the Big Bad Wolf comes knocking with his mighty huff and puff, only hard work, dedication, and patience stand the test of danger. A beautifully animated moral bedtime story for all ages.',
@@ -432,8 +400,6 @@ export const videos = [
     category: 'stories',
     youtubeId: 'xeBMOdQy2mM',
     thumbnail: 'https://img.youtube.com/vi/xeBMOdQy2mM/hqdefault.jpg',
-    duration: '4:15',
-    views: '60M',
     ageRange: '3-8',
     badge: '🦁 Moral Fable',
     description: 'Aesop’s legendary fable about kindness and empathy. A mighty lion spares a tiny mouse who accidentally awakens him. Later, when the lion is trapped in a hunter’s strong rope net, the little mouse returns and chews through the ropes to set the king of the jungle free! No act of kindness, no matter how small, is ever wasted.',
@@ -456,8 +422,6 @@ export const videos = [
     category: 'cartoons',
     youtubeId: 'JyWtQnXSFAA',
     thumbnail: 'https://img.youtube.com/vi/JyWtQnXSFAA/hqdefault.jpg',
-    duration: '11:20',
-    views: '140M',
     ageRange: '2-8',
     badge: '✨ Cartoon Fun',
     description: 'Mila has a magical red pet named Morphle who can morph into anything he wants! In this delightful animated episode, Morphle transforms into alphabet letters, helicopters, and playful creatures to solve everyday neighborhood puzzles with Mila.',
@@ -480,8 +444,6 @@ export const videos = [
     category: 'cartoons',
     youtubeId: 'oY-H2WGThc8',
     thumbnail: 'https://img.youtube.com/vi/oY-H2WGThc8/hqdefault.jpg',
-    duration: '2:38',
-    views: '210M',
     ageRange: '1-6',
     badge: '🌟 Good Habits',
     description: 'Clean up, clean up, everybody everywhere! Turn tidying up toys, blocks, and books from a chore into a high-energy group game. Animated friendly helpers demonstrate putting toys back in boxes, sweeping the floor, and keeping playroom spaces neat and organized.',
@@ -504,8 +466,6 @@ export const videos = [
     category: 'science',
     youtubeId: 'ZHAqT4hXnMw',
     thumbnail: 'https://img.youtube.com/vi/ZHAqT4hXnMw/hqdefault.jpg',
-    duration: '2:14',
-    views: '180M',
     ageRange: '3-9',
     badge: '🪐 Science Hit',
     description: 'Blast off with the Emmy-winning StoryBots from Netflix Jr.! In this thrilling upbeat rock anthem, all eight planets of our solar system introduce themselves: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune! Packed with genuine astronomical facts rendered in spectacular kid-friendly style.',
@@ -528,8 +488,6 @@ export const videos = [
     category: 'science',
     youtubeId: 'tkFPyue5X3Q',
     thumbnail: 'https://img.youtube.com/vi/tkFPyue5X3Q/hqdefault.jpg',
-    duration: '3:47',
-    views: '12M',
     ageRange: '3-10',
     badge: '🌿 Botany',
     description: 'Join Jessi and her robot rat friend Squeaks from SciShow Kids to discover the secret life of seeds! How does a tiny hard seed buried underground know when to sprout, drink water through roots, and grow leaves that reach for warm sunshine? A fun, real-science introduction for budding botanists.',
@@ -552,8 +510,6 @@ export const videos = [
     category: 'science',
     youtubeId: 'al-do-HGuIk',
     thumbnail: 'https://img.youtube.com/vi/al-do-HGuIk/hqdefault.jpg',
-    duration: '3:50',
-    views: '18M',
     ageRange: '4-10',
     badge: '☁️ Earth Science',
     description: 'Where does rain come from, and where does river water go? Follow water drops through the fascinating never-ending journey of evaporation, condensation, precipitation, and collection. Clear scientific animation that turns complex earth science into intuitive wonder.',
@@ -576,8 +532,6 @@ export const videos = [
     category: 'music',
     youtubeId: 'WX8HmogNyCY',
     thumbnail: 'https://img.youtube.com/vi/WX8HmogNyCY/hqdefault.jpg',
-    duration: '2:14',
-    views: '920M',
     ageRange: '1-6',
     badge: '⚡ Speed Up',
     description: 'Get ready to move and speed up! In this high-energy Super Simple Songs classic, kids touch their head, shoulders, knees, and toes along with eyes, ears, mouth, and nose. With each verse, the tempo increases faster and faster for non-stop laughter and exercise.',
@@ -600,8 +554,6 @@ export const videos = [
     category: 'music',
     youtubeId: 'l4WNrvVjiTw',
     thumbnail: 'https://img.youtube.com/vi/l4WNrvVjiTw/hqdefault.jpg',
-    duration: '2:01',
-    views: '350M',
     ageRange: '0-6',
     badge: '👏 Happiness',
     description: 'If you’re happy and you know it, clap your hands! Stomp your feet! Shout hurray! Do all three! A cheerful interactive song that helps kids express and celebrate joyful emotions through whole-body movement and musical expressions.',
@@ -624,8 +576,6 @@ export const videos = [
     category: 'music',
     youtubeId: 'frN3nvhIHUk',
     thumbnail: 'https://img.youtube.com/vi/frN3nvhIHUk/hqdefault.jpg',
-    duration: '2:25',
-    views: '890M',
     ageRange: '1-7',
     badge: '🥦 Silly Song',
     description: 'Do you like broccoli? Yes, I do! Do you like ice cream? Yes, I do! Do you like... broccoli ice cream?! YUCKY! Kids dissolve into hysterics as familiar foods are combined into wonderfully absurd pairs like popcorn pizza, donut juice, and banana soup!',
@@ -648,8 +598,6 @@ export const videos = [
     category: 'music',
     youtubeId: 'fPMjnlTEZwU',
     thumbnail: 'https://img.youtube.com/vi/fPMjnlTEZwU/hqdefault.jpg',
-    duration: '1:44',
-    views: '210M',
     ageRange: '1-5',
     badge: '⚡ Action',
     description: 'Hop, hop, hop, run, run, run, now let’s stop! An energetic, physical warmup movement song by Super Simple Songs featuring Noodle & Pals. Helps toddlers practice listening to audio cues and practicing dynamic gross motor actions.',
@@ -672,8 +620,6 @@ export const videos = [
     category: 'music',
     youtubeId: 'gghDRJVxFxU',
     thumbnail: 'https://img.youtube.com/vi/gghDRJVxFxU/hqdefault.jpg',
-    duration: '2:14',
-    views: '150M',
     ageRange: '1-6',
     badge: '☀️ Morning',
     description: 'Every day I go to school, I meet my friends and we all say hello! The Singing Walrus greets the day with cheerful tunes, bright smiles, and polite social greetings that brighten up every morning.',
@@ -696,8 +642,6 @@ export const videos = [
     category: 'nursery-rhymes',
     youtubeId: 'pZw9veQ76fo',
     thumbnail: 'https://img.youtube.com/vi/pZw9veQ76fo/hqdefault.jpg',
-    duration: '2:44',
-    views: '1.1B',
     ageRange: '0-5',
     badge: '🦆 Classic',
     description: 'Five little ducks went out one day, over the hill and far away! When Mother Duck said Quack, Quack, Quack, only four little ducks came back. A beloved subtraction countdown song that gently resolves with all five ducks returning safely home.',
@@ -720,8 +664,6 @@ export const videos = [
     category: 'music',
     youtubeId: 'ubmiT8JKeRU',
     thumbnail: 'https://img.youtube.com/vi/ubmiT8JKeRU/hqdefault.jpg',
-    duration: '1:45',
-    views: '580M',
     ageRange: '1-6',
     badge: '🐒 Silly Dance',
     description: 'Bananas unite! Peel banana, chop banana, mash banana, eat banana! Go bananas with Pinkfong in this viral, hilarious monkey dance full of high-energy wiggle fun for the entire family.',
@@ -744,8 +686,6 @@ export const videos = [
     category: 'learning',
     youtubeId: 'wCio_xVlgQ0',
     thumbnail: 'https://img.youtube.com/vi/wCio_xVlgQ0/hqdefault.jpg',
-    duration: '2:11',
-    views: '310M',
     ageRange: '1-6',
     badge: '🦷 Hygiene',
     description: 'Brush your teeth, up and down, round and round! Sparky the dog and friends show how easy and fun it is to keep our pearly whites shiny clean every morning and night.',
@@ -768,8 +708,6 @@ export const videos = [
     category: 'music',
     youtubeId: 'ug1pI-Ephns',
     thumbnail: 'https://img.youtube.com/vi/ug1pI-Ephns/hqdefault.jpg',
-    duration: '2:16',
-    views: '490M',
     ageRange: '0-6',
     badge: '💖 Family',
     description: 'Skidamarink a dink a dink, skidamarink a doo, I love you! A sweet, heartwarming classic song teaching children to express affection for family morning, noon, and night.',
@@ -792,8 +730,6 @@ export const videos = [
     category: 'learning',
     youtubeId: '4XLQpRI_wOQ',
     thumbnail: 'https://img.youtube.com/vi/4XLQpRI_wOQ/hqdefault.jpg',
-    duration: '2:21',
-    views: '280M',
     ageRange: '2-6',
     badge: '🎒 Routine',
     description: 'This is the way we wash our face, comb our hair, brush our teeth, and get dressed for school! Follow along with daily morning routines that encourage early independence.',
@@ -816,8 +752,6 @@ export const videos = [
     category: 'learning',
     youtubeId: 'P65yE_EXLd8',
     thumbnail: 'https://img.youtube.com/vi/P65yE_EXLd8/hqdefault.jpg',
-    duration: '1:45',
-    views: '320M',
     ageRange: '2-7',
     badge: '🎨 Imagination',
     description: 'Rock, scissors, paper, 1, 2, 3! What can you make? Put your hands together to create an octopus, a snail, and a butterfly in this imaginative fingerplay favorite.',
@@ -840,8 +774,6 @@ export const videos = [
     category: 'learning',
     youtubeId: 'a04XY2LEAbE',
     thumbnail: 'https://img.youtube.com/vi/a04XY2LEAbE/hqdefault.jpg',
-    duration: '2:15',
-    views: '95M',
     ageRange: '1-5',
     badge: '🖐️ Opposites',
     description: 'Open, shut them, open, shut them, give a little clap! Learn conceptual opposites: big and small, fast and slow, loud and quiet, peek-a-boo and clap clap clap.',
@@ -864,8 +796,6 @@ export const videos = [
     category: 'nursery-rhymes',
     youtubeId: '4yjpV33qHCo',
     thumbnail: 'https://img.youtube.com/vi/4yjpV33qHCo/hqdefault.jpg',
-    duration: '2:05',
-    views: '140M',
     ageRange: '0-5',
     badge: '🌊 Undersea',
     description: 'Meet Finny the little friendly shark and her undersea family! Explore warm ocean reefs and playful coral games with soft animated colors and soothing musical tempo.',
@@ -888,8 +818,6 @@ export const videos = [
     category: 'nursery-rhymes',
     youtubeId: 'TdDypyS_5zE',
     thumbnail: 'https://img.youtube.com/vi/TdDypyS_5zE/hqdefault.jpg',
-    duration: '2:31',
-    views: '220M',
     ageRange: '1-6',
     badge: '🛏️ Counting',
     description: 'There were ten in the bed and the little one said: "Roll over! Roll over!" So they all rolled over and one fell out! A rhythmic bedtime countdown from 10 to 1.',
@@ -912,8 +840,6 @@ export const videos = [
     category: 'music',
     youtubeId: 'cSPmGPIyykU',
     thumbnail: 'https://img.youtube.com/vi/cSPmGPIyykU/hqdefault.jpg',
-    duration: '3:20',
-    views: '80M',
     ageRange: '2-7',
     badge: '🏃 Movement',
     description: 'Move and groove, then freeze when the music stops! Jack Hartmann combines rhyming word games with physical aerobic freezing games that boost attention span.',
@@ -928,29 +854,14 @@ export const videos = [
   }
 ];
 
-export const featuredVideos = videos.slice(0, 4);
-
 export function getVideoTimestamp(video) {
   if (!video) return 0;
-  if (video.updatedAt) {
-    const t = new Date(video.updatedAt).getTime();
-    if (!isNaN(t)) return t;
-  }
-  if (video.syncedAt) {
-    const t = new Date(video.syncedAt).getTime();
-    if (!isNaN(t)) return t;
-  }
-  if (video.publishedAt) {
-    const t = new Date(video.publishedAt).getTime();
-    if (!isNaN(t)) return t;
-  }
-  if (video.createdAt) {
-    const t = new Date(video.createdAt).getTime();
+  for (const value of [video.updatedAt, video.syncedAt, video.publishedAt, video.createdAt]) {
+    const t = value ? new Date(value).getTime() : NaN;
     if (!isNaN(t)) return t;
   }
   if (typeof video.id === 'string' && video.id.startsWith('dyn_')) {
-    const parts = video.id.split('_');
-    const num = Number(parts[1]);
+    const num = Number(video.id.split('_')[1]);
     if (!isNaN(num) && num > 0) return num;
   }
   return 0;
@@ -958,114 +869,165 @@ export function getVideoTimestamp(video) {
 
 export function sortVideosByNewest(list) {
   if (!Array.isArray(list)) return [];
-  return [...list].sort((a, b) => {
-    const timeA = getVideoTimestamp(a);
-    const timeB = getVideoTimestamp(b);
-    if (timeA !== timeB) {
-      return timeB - timeA;
-    }
-    return 0;
-  });
+  return [...list].sort((a, b) => getVideoTimestamp(b) - getVideoTimestamp(a));
 }
 
 export function getDynamicVideos() {
-  if (Array.isArray(dynamicVideosJson)) {
-    return dynamicVideosJson;
-  }
-  return [];
+  return Array.isArray(dynamicVideosJson) ? dynamicVideosJson : [];
 }
 
-export function getAllVideos() {
-  const dyn = getDynamicVideos();
-  const dynamicMap = new Map();
-  dyn.forEach((v) => {
-    if (v.youtubeId) dynamicMap.set(v.youtubeId, v);
-  });
+function formatDuration(totalSeconds) {
+  const h = Math.floor(totalSeconds / 3600);
+  const m = Math.floor((totalSeconds % 3600) / 60);
+  const s = String(totalSeconds % 60).padStart(2, '0');
+  return h > 0 ? `${h}:${String(m).padStart(2, '0')}:${s}` : `${m}:${s}`;
+}
 
-  const remainingStatic = videos.filter((v) => !dynamicMap.has(v.youtubeId));
-  const combined = [...dyn, ...remainingStatic];
-  return sortVideosByNewest(combined);
+const SPANISH_TITLE = /canciones|espa[nñ]ol|[¡¿]/i;
+
+// Adds the facts we know about a video. Unknown values stay null: pages hide them
+// instead of showing a made-up duration, view count or upload date.
+function enrich(video, curated) {
+  const meta = youtubeMeta[video.youtubeId];
+  const notes = editorialNotes[video.slug];
+  return {
+    ...video,
+    ...notes,
+    hasNotes: curated || Boolean(notes),
+    description:
+      notes?.description ||
+      video.description ||
+      `“${video.title}” is a video by ${video.channel}, shown here through YouTube’s embedded player.`,
+    learningPoints: notes?.learningPoints || video.learningPoints || [],
+    language: notes?.language || (SPANISH_TITLE.test(video.title) ? 'es' : 'en'),
+    seconds: meta?.seconds ?? null,
+    duration: meta ? formatDuration(meta.seconds) : null,
+    uploadDate: meta?.uploadDate || video.publishedAt || null,
+  };
+}
+
+// The data is fixed at build time (each sync commits new JSON and redeploys),
+// so the merged list only needs to be built once per process.
+const allVideos = (() => {
+  const synced = getDynamicVideos();
+  const syncedIds = new Set(synced.map((v) => v.youtubeId));
+  return sortVideosByNewest([
+    ...synced.map((v) => enrich(v, false)),
+    ...videos.filter((v) => !syncedIds.has(v.youtubeId)).map((v) => enrich(v, true)),
+  ]);
+})();
+
+export function getAllVideos() {
+  return allVideos;
+}
+
+// Search engines should only see pages that carry our own content. Synced videos
+// without notes are near-identical shells around an embed, so they are noindex.
+export function isIndexable(video) {
+  return Boolean(video?.hasNotes);
+}
+
+export function getIndexableVideos() {
+  return allVideos.filter(isIndexable);
 }
 
 export function getVideoBySlug(slug) {
-  const all = getAllVideos();
-  return all.find((v) => v.slug === slug || v.id === slug);
+  return allVideos.find((v) => v.slug === slug || v.id === slug);
+}
+
+// Small objects for listing pages and the client-side search.
+export function toCard(video) {
+  return {
+    slug: video.slug,
+    title: video.title,
+    channel: video.channel,
+    category: video.category,
+    thumbnail: video.thumbnail,
+    duration: video.duration,
+    ageRange: video.ageRange || null,
+    badge: video.badge || null,
+  };
+}
+
+// Mixes videos that have notes with the next ones in the same category, so that
+// every video page is linked from several others.
+export function getRelatedVideos(video, count = 8) {
+  const ring = allVideos.filter((v) => v.category === video.category);
+  const position = ring.findIndex((v) => v.slug === video.slug);
+  const following = [...ring.slice(position + 1), ...ring.slice(0, Math.max(position, 0))];
+  const picked = following.filter(isIndexable).slice(0, Math.ceil(count / 2));
+  for (const v of [...following, ...allVideos]) {
+    if (picked.length >= count) break;
+    if (v.slug !== video.slug && !picked.includes(v)) picked.push(v);
+  }
+  return picked;
 }
 
 export const categoryDetails = {
   'nursery-rhymes': {
     id: 'nursery-rhymes',
     label: '🎵 Nursery Rhymes',
-    title: 'Safe Nursery Rhymes & Songs for Toddlers',
-    description: 'Watch the best classic nursery rhymes, toddler songs, and baby lullabies in a 100% child-safe, ad-screened environment. Sing along with Baby Shark, Wheels on the Bus, and more!',
-    seoHeading: '🎵 Safe Nursery Rhymes & Toddler Songs',
-    introText: 'Sing along to timeless nursery rhymes and baby songs that foster language acquisition, rhythm, and joyful early childhood memories. Handpicked and certified child-friendly.',
-    keywords: ['nursery rhymes for kids', 'baby songs lyrics', 'toddler rhymes', 'preschool sing along songs', 'cocomelon rhymes safe']
+    title: 'Nursery Rhymes & Songs for Toddlers',
+    description: 'Classic nursery rhymes, toddler songs and lullabies from children’s channels. Sing along with Baby Shark, Wheels on the Bus, Twinkle Twinkle and more.',
+    seoHeading: '🎵 Nursery Rhymes & Toddler Songs',
+    introText: 'Nursery rhymes give small children short, repeated lines they can remember and sing back. This page brings together traditional rhymes, action songs and lullabies from Super Simple Songs, CoComelon, Pinkfong, ChuChu TV and other children’s channels. Videos with our own notes and activity ideas are listed first.',
   },
   'animals': {
     id: 'animals',
     label: '🦁 Animals',
-    title: 'Animal Learning Videos & Wildlife for Kids',
-    description: 'Explore the fascinating animal kingdom! Learn farm animals, jungle wildlife, zoo sounds, and marine creatures with educational, safe videos for kids.',
-    seoHeading: '🦁 Animal Discovery & Wildlife for Kids',
-    introText: 'Introduce little explorers to animal sounds, habitats, and gentle wildlife facts. Inspire curiosity about nature, pets, and ocean life in a safe space.',
-    keywords: ['animal videos for toddlers', 'zoo animal sounds for kids', 'wildlife learning for preschool', 'farm animal songs for children']
+    title: 'Animal Songs & Videos for Kids',
+    description: 'Animal songs and videos for young children: farm animals, zoo and jungle animals, pets and sea creatures, with the sounds they make.',
+    seoHeading: '🦁 Animal Songs & Videos for Kids',
+    introText: 'Animal names and sounds are among the first words many children enjoy saying. Here you will find songs about the farm, the zoo, the jungle, pets and the ocean. Videos with our own notes and activity ideas are listed first.',
   },
   'learning': {
     id: 'learning',
     label: '📚 Learn & Grow',
-    title: 'Educational Learning Videos for Toddlers & Preschoolers',
-    description: 'Educational videos for kids: ABC phonics, numbers, colors, shapes, and early preschool concepts in a safe, gentle, ad-screened environment.',
-    seoHeading: '📚 Educational & Early Learning Videos for Kids',
-    introText: 'Boost your child\'s cognitive development with fun and gentle educational lessons. From counting numbers to alphabet phonics and colors, every video is screened for positive screen time.',
-    keywords: ['educational videos for toddlers', 'preschool learning videos', 'alphabet phonics for kids', 'counting songs for kindergarten']
+    title: 'Learning Videos for Toddlers & Preschoolers',
+    description: 'ABC phonics, counting, colors, shapes and daily routines: learning videos for toddlers and preschoolers, with notes and activity ideas for parents.',
+    seoHeading: '📚 Learning Videos for Toddlers & Preschoolers',
+    introText: 'Songs and short lessons on the alphabet, numbers, colors, shapes, body parts and everyday routines. They work best as a starting point: watch one, then practise the same idea with things around the house. Videos with our own notes and activity ideas are listed first.',
   },
   'stories': {
     id: 'stories',
     label: '📖 Stories',
-    title: 'Calming Bedtime Stories & Moral Tales for Children',
-    description: 'Calming bedtime stories, moral fairy tales, and illustrated audiobooks for children. Perfect for relaxing evening routines, imagination, and peaceful sleep.',
-    seoHeading: '📖 Calming Bedtime Stories & Moral Tales for Kids',
-    introText: 'Nurture imagination, empathy, and listening skills with our soothing storybook readings. Ideal for winding down before bedtime or quiet afternoon rest periods.',
-    keywords: ['bedtime stories for toddlers', 'moral stories for kids videos', 'audio picture books for children', 'bedtime sleep stories for kids']
+    title: 'Bedtime Stories & Fairy Tales for Kids',
+    description: 'Short stories, fables and fairy tales for children, including The Three Little Pigs and The Lion and the Mouse. Good for quiet time and bedtime.',
+    seoHeading: '📖 Bedtime Stories & Fairy Tales for Kids',
+    introText: 'Fables and fairy tales told in a few minutes each, for quiet afternoons or the end of the day. Ask your child to retell the story in their own words afterwards. Videos with our own notes and activity ideas are listed first.',
   },
   'cartoons': {
     id: 'cartoons',
     label: '🎨 Cartoons',
-    title: 'Safe & Gentle Cartoons for Children',
-    description: 'Wholesome, non-violent animated cartoons for toddlers and children. Screened for positive life lessons, friendship, and gentle storytelling.',
-    seoHeading: '🎨 Wholesome & Safe Cartoons for Children',
-    introText: 'Delightful and gentle cartoon adventures featuring friendly animal characters, everyday problem solving, and social-emotional growth with zero overstimulation.',
-    keywords: ['safe cartoons for kids', 'gentle cartoons for toddlers', 'wholesome animation for children', 'non-violent kid cartoons']
+    title: 'Cartoons for Toddlers & Young Children',
+    description: 'Cartoons for toddlers and young children, with friendly characters, everyday routines and simple problem solving.',
+    seoHeading: '🎨 Cartoons for Toddlers & Young Children',
+    introText: 'Animated episodes and songs with friendly characters who play, tidy up, solve small problems and help one another. Videos with our own notes and activity ideas are listed first.',
   },
   'science': {
     id: 'science',
     label: '🔬 Science',
-    title: 'Easy Science & Space Discovery for Kids',
-    description: 'Easy science experiments, solar system planets, weather, and nature exploration designed for young curious minds in a child-safe environment.',
-    seoHeading: '🔬 Easy Science & Curiosity Videos for Kids',
-    introText: 'Spark curiosity with age-appropriate science videos explaining how the world works: planets, rainbows, dinosaurs, and simple nature exploration.',
-    keywords: ['easy science for kids', 'space and planets for children', 'simple experiments for kindergarten', 'stem videos for toddlers']
+    title: 'Science Videos for Kids: Space, Plants, Water',
+    description: 'Easy science videos for curious children: the planets of the solar system, how a seed becomes a plant and how the water cycle works.',
+    seoHeading: '🔬 Easy Science Videos for Kids',
+    introText: 'Short answers to big questions: which planets go around the sun, how a seed becomes a plant, and where rain comes from. Suited to preschool and early primary children. Videos with our own notes and activity ideas are listed first.',
   },
   'music': {
     id: 'music',
     label: '🎶 Music & Dance',
-    title: 'Kids Dance Songs & Active Movement Videos',
-    description: 'Energizing music, dance-along songs, and gross motor skill exercises for toddlers and preschoolers. Fun physical movement and freeze dance games.',
-    seoHeading: '🎶 Music, Dance Along & Active Movement for Kids',
-    introText: 'Get little bodies moving with rhythm, coordination exercises, and upbeat songs! Promotes gross motor skills, physical health, and energetic indoor fun.',
-    keywords: ['kids dance along songs', 'freeze dance song for preschool', 'gross motor skills dance for toddlers', 'action songs for children']
-  }
+    title: 'Dance & Action Songs for Kids',
+    description: 'Dance-along songs, action songs and freeze games that get toddlers and preschoolers moving, with activity ideas for parents and teachers.',
+    seoHeading: '🎶 Dance & Action Songs for Kids',
+    introText: 'Songs for moving: touch your toes, clap, stomp, freeze and dance. Useful on rainy days, between classroom activities, or whenever there is energy to burn. Videos with our own notes and activity ideas are listed first.',
+  },
 };
 
 export function getCategoryBySlug(slug) {
-  return categoryDetails[slug] || categories.find((c) => c.id === slug) || null;
+  return categoryDetails[slug] || null;
 }
 
+// Videos with notes come first, then the newest synced ones.
 export function getVideosByCategory(categorySlug) {
-  const all = getAllVideos();
-  if (categorySlug === 'all') return all;
-  return all.filter((v) => v.category === categorySlug);
+  const inCategory = allVideos.filter((v) => v.category === categorySlug);
+  return [...inCategory.filter(isIndexable), ...inCategory.filter((v) => !isIndexable(v))];
 }
-
-

@@ -1,19 +1,9 @@
-import { NextResponse } from 'next/server';
-import { getAllVideos } from '@/lib/videoStore';
+import { getAllVideos, toCard } from '@/data/videos';
 
-// Dynamic route so newly synced videos are served without rebuild
-export const dynamic = 'force-dynamic';
+// Rebuilt with every sync deploy, so it always matches the published video pages.
+export const dynamic = 'force-static';
 
-export async function GET() {
-  try {
-    const videos = getAllVideos();
-    return NextResponse.json(videos, {
-      headers: {
-        'Cache-Control': 'public, s-maxage=60, stale-while-revalidate=300',
-      },
-    });
-  } catch (error) {
-    console.error('Error in /api/videos:', error);
-    return NextResponse.json({ error: 'Failed to fetch videos' }, { status: 500 });
-  }
+// Compact list for the homepage search and pagination.
+export function GET() {
+  return Response.json(getAllVideos().map(toCard));
 }

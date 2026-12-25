@@ -1,64 +1,32 @@
-import { getAllVideos, categoryDetails } from '@/data/videos';
+import { categoryDetails, getAllVideos, getIndexableVideos, getVideoTimestamp } from '@/data/videos';
+import { SITE_URL } from '@/lib/seo';
 
-export default async function sitemap() {
-  const baseUrl = 'https://thetubekids.com';
+// Update these when the text they describe changes. A `lastmod` that always says
+// "now" teaches search engines to ignore the field.
+const PAGES_UPDATED = '2026-12-25';
+const VIDEO_NOTES_UPDATED = '2026-12-25';
+
+function newest(videos) {
+  const latest = Math.max(new Date(PAGES_UPDATED).getTime(), ...videos.map(getVideoTimestamp));
+  return new Date(latest).toISOString();
+}
+
+export default function sitemap() {
   const videos = getAllVideos();
 
-  // Core static pages
-  const staticPages = [
-    {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 1.0,
-    },
-    {
-      url: `${baseUrl}/about`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/safety`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/parent-guide`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/contact`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.5,
-    },
-    {
-      url: `${baseUrl}/privacy`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.4,
-    },
+  return [
+    { url: SITE_URL, lastModified: newest(videos) },
+    ...['about', 'safety', 'parent-guide', 'contact', 'privacy'].map((page) => ({
+      url: `${SITE_URL}/${page}`,
+      lastModified: PAGES_UPDATED,
+    })),
+    ...Object.keys(categoryDetails).map((slug) => ({
+      url: `${SITE_URL}/category/${slug}`,
+      lastModified: newest(videos.filter((v) => v.category === slug)),
+    })),
+    ...getIndexableVideos().map((v) => ({
+      url: `${SITE_URL}/video/${v.slug}`,
+      lastModified: VIDEO_NOTES_UPDATED,
+    })),
   ];
-
-  // Category Pillar Hub pages (High SEO Priority)
-  const categoryPages = Object.keys(categoryDetails).map((slug) => ({
-    url: `${baseUrl}/category/${slug}`,
-    lastModified: new Date(),
-    changeFrequency: 'daily',
-    priority: 0.9,
-  }));
-
-  // Dynamic video pages
-  const videoPages = videos.map((v) => ({
-    url: `${baseUrl}/video/${v.slug}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly',
-    priority: 0.8,
-  }));
-
-  return [...staticPages, ...categoryPages, ...videoPages];
 }

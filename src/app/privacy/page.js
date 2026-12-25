@@ -1,118 +1,76 @@
-import Link from 'next/link';
+import InfoPage from '@/components/InfoPage';
+import { CONTACT_EMAIL, SITE_URL, pageMetadata } from '@/lib/seo';
 
-export const metadata = {
-  title: 'Privacy Policy — COPPA Compliant Privacy Standards',
-  description: 'thetubekids.com Privacy Policy. We do not collect personal information from children and comply fully with COPPA and GDPR-K regulations.',
-  alternates: {
-    canonical: '/privacy',
-  },
-  openGraph: {
-    title: 'Privacy Policy | thetubekids.com',
-    description: 'We prioritize children privacy. No tracking, no personal data collection from minors, 100% COPPA compliant.',
-    url: '/privacy',
-  },
-};
+export const metadata = pageMetadata({
+  title: 'Privacy Policy: Cookies, Ads and Analytics',
+  description:
+    'What Thetubekids.com collects and what it does not: no accounts, Google Analytics for page statistics, child-directed Google ads and YouTube’s player.',
+  path: '/privacy',
+});
 
 export default function PrivacyPage() {
   return (
-    <div className="info-page">
-      {/* Background blobs */}
-      <div className="bg-blob bg-blob-1" aria-hidden="true" />
-      <div className="bg-blob bg-blob-2" aria-hidden="true" />
+    <InfoPage
+      badge="🔒 Privacy"
+      badgeStyle={{ background: '#FEE2E2', color: '#991B1B' }}
+      title="Privacy Policy"
+      intro="Last updated: December 25, 2026. This page describes what happens to data when you or your child visit Thetubekids.com."
+    >
+      <div className="privacy-body">
+        <section className="privacy-section">
+          <h2>1. Information We Ask For</h2>
+          <p>
+            None. There are no accounts, comments, quizzes or forms that send us data. We do not ask children for their name, address, phone number, school, photo or any other personal information.
+          </p>
+          <p>
+            If you write to us by email, we receive your email address and whatever you include, and we use it only to answer you. Children should ask a parent to write for them.
+          </p>
+        </section>
 
-      {/* Header */}
-      <header className="header">
-        <div className="header-inner">
-          <Link href="/" className="logo-area">
-            <img src="/icon.png" alt="thetubekids.com Logo" className="logo-img" />
-            <div className="logo-text">
-              <span className="logo-title">🌈 thetubekids.com</span>
-              <span className="logo-subtitle">Safe Videos for Kids</span>
-            </div>
-          </Link>
-          <div className="header-actions">
-            <Link href="/" className="back-home-btn">
-              🏠 Back to Home
-            </Link>
+        <section className="privacy-section">
+          <h2>2. Page Statistics (Google Analytics)</h2>
+          <p>
+            We use Google Analytics to see how many people visit, which pages they open and which countries and device types they use. Google Analytics sets cookies to tell one browser from another. We have turned off Google signals and ad personalisation for this data. You can block it with <a href="https://tools.google.com/dlpage/gaoptout" rel="nofollow noopener" target="_blank">Google’s opt-out add-on</a>.
+          </p>
+        </section>
+
+        <section className="privacy-section">
+          <h2>3. Advertising (Google AdSense)</h2>
+          <p>
+            Pages load Google AdSense and may show ads. Because this site is made for children, we tag ad requests as child-directed and ask for non-personalised ads only. Google may still use cookies or similar identifiers for purposes such as limiting how often an ad appears, measuring ads and preventing fraud. Read <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow noopener" target="_blank">how Google uses information from sites that use its services</a>.
+          </p>
+        </section>
+
+        <section className="privacy-section">
+          <h2>4. Videos (YouTube)</h2>
+          <p>
+            Videos play in YouTube’s privacy-enhanced player (youtube-nocookie.com), and thumbnails load from YouTube’s servers. YouTube receives technical data such as the IP address and browser type, and may store data on the device once a video is played. <a href="https://policies.google.com/privacy" rel="nofollow noopener" target="_blank">Google’s Privacy Policy</a> applies to the player.
+          </p>
+        </section>
+
+        <section className="privacy-section">
+          <h2>5. Server Logs</h2>
+          <p>
+            Our hosting provider, Vercel, processes technical data such as IP address, browser type and requested page in order to deliver the site and protect it from abuse.
+          </p>
+        </section>
+
+        <section className="privacy-section">
+          <h2>6. Children’s Privacy</h2>
+          <p>
+            We do not knowingly collect personal information that a child types in, because nothing typed on this site is sent to us. If you believe a child has sent us personal information by email, write to us and we will delete it.
+          </p>
+        </section>
+
+        <section className="privacy-section">
+          <h2>7. Contact</h2>
+          <p>Questions about this policy, or a request to delete an email you sent us:</p>
+          <div className="contact-box-mini">
+            <strong>Email:</strong> <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a><br />
+            <strong>Website:</strong> {SITE_URL}
           </div>
-        </div>
-      </header>
-
-      {/* Main Container */}
-      <main className="info-container">
-        <div className="info-card">
-          <div className="info-hero">
-            <span className="info-hero-badge" style={{ background: '#FEE2E2', color: '#991B1B' }}>
-              🔒 Transparent &amp; Secure
-            </span>
-            <h1 className="info-title">Privacy Policy</h1>
-            <p className="info-subtitle">
-              Last updated: October 2026. Your child&apos;s privacy is our top priority. At thetubekids.com, we design our platform to collect the minimum data necessary to serve you high-quality videos safely.
-            </p>
-          </div>
-
-          <div className="privacy-body">
-            <section className="privacy-section">
-              <h2>1. Children’s Online Privacy Protection Act (COPPA)</h2>
-              <p>
-                thetubekids.com strictly adheres to the United States Children’s Online Privacy Protection Act (COPPA) and international child privacy frameworks including GDPR-K (General Data Protection Regulation for Kids).
-              </p>
-              <p>
-                We do <strong>NOT</strong> knowingly request, collect, or store any personal information (such as full names, home addresses, phone numbers, geolocation, or school names) from children under the age of 13.
-              </p>
-            </section>
-
-            <section className="privacy-section">
-              <h2>2. Information We Do and Do Not Collect</h2>
-              <ul>
-                <li><strong>No User Accounts Required:</strong> Children and parents can enjoy all features of thetubekids.com without creating an account or providing an email address.</li>
-                <li><strong>No Behavioral Tracking:</strong> We do not track children across third-party websites or build advertising profiles.</li>
-                <li><strong>Anonymous Server Logs:</strong> Standard web server technical logs (e.g. browser type, operating system) are used solely for site reliability, caching, and DDOS defense.</li>
-              </ul>
-            </section>
-
-            <section className="privacy-section">
-              <h2>3. Embedded YouTube Player</h2>
-              <p>
-                Videos on thetubekids.com are streamed via YouTube’s official embedded player API in strict mode (<code style={{ background: '#F3F4F6', padding: '2px 6px', borderRadius: '4px' }}>youtube.com/embed/</code>). When viewing videos, YouTube/Google may collect technical data according to Google&apos;s Privacy Policy. We configure our player parameters to suppress personalized advertising and related third-party suggestions wherever supported.
-              </p>
-            </section>
-
-            <section className="privacy-section">
-              <h2>4. Cookies &amp; Local Storage</h2>
-              <p>
-                thetubekids.com uses minimal local storage strictly for functional preferences (such as category filtering or pagination state). We do not deploy third-party advertising cookies.
-              </p>
-            </section>
-
-            <section className="privacy-section">
-              <h2>5. Contact Our Privacy Officer</h2>
-              <p>
-                If parents or legal guardians have questions regarding this Privacy Policy or wish to request information, please reach out to our dedicated privacy contact:
-              </p>
-              <div className="contact-box-mini">
-                <strong>Email:</strong> privacy@thetubekids.com<br />
-                <strong>Website:</strong> https://thetubekids.com
-              </div>
-            </section>
-          </div>
-        </div>
-      </main>
-
-      {/* Footer */}
-      <footer className="footer" style={{ marginTop: '48px' }}>
-        <div className="footer-inner">
-          <div className="footer-bottom">
-            <span className="footer-copy">
-              © 2024 thetubekids.com. COPPA compliant privacy standards.
-            </span>
-            <div className="footer-safe-label">
-              <span>🛡️</span>
-              <span>100% Safe &amp; Curated Content</span>
-            </div>
-          </div>
-        </div>
-      </footer>
-    </div>
+        </section>
+      </div>
+    </InfoPage>
   );
 }

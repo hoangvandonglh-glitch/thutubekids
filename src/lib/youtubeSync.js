@@ -1,50 +1,7 @@
 import https from 'https';
+import { MONITORED_CHANNELS } from '@/data/channels';
 import { getAllVideos, saveDynamicVideos } from './videoStore';
 import { isGithubPersistEnabled, persistVideosToGithub } from './githubPersist';
-
-// Curated verified safe kids channels for automatic sync
-export const MONITORED_CHANNELS = [
-  {
-    name: 'Super Simple Songs',
-    channelId: 'UCLsooMJoIpl_7ux2jvdPB-Q',
-    defaultCategory: 'nursery-rhymes',
-  },
-  {
-    name: 'Cocomelon - Nursery Rhymes',
-    channelId: 'UCbCmjCuTUZos6Inko4u57UQ',
-    defaultCategory: 'nursery-rhymes',
-  },
-  {
-    name: 'Pinkfong! Kids Songs & Stories',
-    channelId: 'UCcdwLMPsaU2ezNSJU1nFoBQ',
-    defaultCategory: 'nursery-rhymes',
-  },
-  {
-    name: 'The Singing Walrus',
-    channelId: 'UCe1VpF4wS_kdcjyTRSXBcnQ',
-    defaultCategory: 'learning',
-  },
-  {
-    name: 'ChuChu TV Nursery Rhymes',
-    channelId: 'UCBnZ16ahKA2DZ_T5W0FPUXg',
-    defaultCategory: 'nursery-rhymes',
-  },
-  {
-    name: 'Dave and Ava - Nursery Rhymes',
-    channelId: 'UC3xdYJcb7ny8Weoo53vS9LA',
-    defaultCategory: 'nursery-rhymes',
-  },
-  {
-    name: 'Bounce Patrol - Kids Songs',
-    channelId: 'UCAcq6oZXEN9KObS3a1ZDdPw',
-    defaultCategory: 'music',
-  },
-  {
-    name: 'Blippi - Educational Videos for Kids',
-    channelId: 'UCx3RchaoRFpDpB60x7xRREw',
-    defaultCategory: 'learning',
-  },
-];
 
 // Helper to make HTTPS GET request
 function fetchText(url) {
@@ -93,13 +50,13 @@ async function fetchChannelVideosViaRSS(channelId) {
       const entryContent = match[1];
       const videoIdMatch = entryContent.match(/<yt:videoId>([^<]+)<\/yt:videoId>/);
       const titleMatch = entryContent.match(/<title>([^<]+)<\/title>/);
-      const descMatch = entryContent.match(/<media:description>([\s\S]*?)<\/media:description>/);
+      const publishedMatch = entryContent.match(/<published>([^<]+)<\/published>/);
 
       if (videoIdMatch) {
         entries.push({
           youtubeId: videoIdMatch[1],
           title: titleMatch ? titleMatch[1].trim() : '',
-          rawDescription: descMatch ? descMatch[1].trim() : '',
+          publishedAt: publishedMatch ? publishedMatch[1].trim() : null,
         });
       }
     }
@@ -123,7 +80,7 @@ async function fetchChannelVideosViaAPI(channelId, apiKey) {
     return json.items.map((item) => ({
       youtubeId: item.id.videoId,
       title: item.snippet.title,
-      rawDescription: item.snippet.description,
+      publishedAt: item.snippet.publishedAt || null,
     }));
   } catch (err) {
     console.error(`YouTube API v3 fetch error for channel ${channelId}:`, err);
@@ -166,30 +123,6 @@ function detectCategory(title, defaultCat) {
     return 'music';
   }
   return defaultCat || 'nursery-rhymes';
-}
-
-// Generate rich educational metadata
-function generateMetadata(title, channelName, category) {
-  const cleanTitle = title.replace(/[^\w\s]/gi, '').trim();
-
-  const description = `${cleanTitle} is a joyful and safe educational video from ${channelName}. Carefully crafted for toddlers and early learners, this video promotes wholesome values, language growth, and active participation in a positive screen-time environment.`;
-
-  const learningPoints = [
-    `Encourages active listening, word recognition, and cadence in English`,
-    `Builds positive focus and musical rhythm through guided repetition`,
-    `Fosters cheerful family interaction and screen time self-regulation`,
-  ];
-
-  const parentTips = `Watch this video together with your child and ask them about their favorite part or imitate the movements together!`;
-
-  return {
-    description,
-    learningPoints,
-    parentTips,
-    ageRange: category === 'science' ? '3-9' : '1-6',
-    badge: '✨ Newly Added',
-    tags: [category, 'safe kids', 'educational', channelName.toLowerCase().split(' ')[0]],
-  };
 }
 
 // Main Sync Function called by Vercel Cron or Manual Admin Trigger
@@ -237,9 +170,9 @@ export async function syncLatestVideos() {
         existingSlugSet.add(slug);
         existingIdSet.add(item.youtubeId);
 
-        // 4. Categorize & generate rich article content
+        // 4. Store only what we know. Pages without notes in src/data/editorial.js are
+        // noindex, so there is no need to invent a description or a duration here.
         const category = detectCategory(oEmbed.title || item.title, ch.defaultCategory);
-        const meta = generateMetadata(oEmbed.title || item.title, ch.name, category);
 
         const newVideoObject = {
           id: `dyn_${Date.now()}_${item.youtubeId}`,
@@ -249,15 +182,7 @@ export async function syncLatestVideos() {
           category,
           youtubeId: item.youtubeId,
           thumbnail: oEmbed.thumbnail,
-          duration: '3:00',
-          views: 'Fresh',
-          ageRange: meta.ageRange,
-          badge: meta.badge,
-          description: meta.description,
-          learningPoints: meta.learningPoints,
-          lyrics: `Sing and follow along with ${cleanWords(oEmbed.title || item.title)}!`,
-          parentTips: meta.parentTips,
-          tags: meta.tags,
+          publishedAt: item.publishedAt,
           syncedAt: new Date().toISOString(),
           updatedAt: new Date().toISOString(),
         };
@@ -300,8 +225,4 @@ export async function syncLatestVideos() {
     addedVideos: newlyAdded.map((v) => ({ title: v.title, slug: v.slug, youtubeId: v.youtubeId })),
     logs: logMessages,
   };
-}
-
-function cleanWords(str) {
-  return str.replace(/[^a-zA-Z0-9\s]/g, '').trim();
 }

@@ -8,6 +8,7 @@ export default function VideoCard({ video, index = 0 }) {
       className="video-card animate-in"
       style={{ animationDelay: `${(index % 12) * 0.04}s`, textDecoration: 'none' }}
       href={`/video/${video.slug}`}
+      prefetch={false}
       aria-label={`Watch ${video.title}`}
     >
       <div className="video-thumb-wrap">
@@ -15,15 +16,15 @@ export default function VideoCard({ video, index = 0 }) {
           src={video.thumbnail}
           alt={video.title}
           className="video-thumb"
+          width="480"
+          height="360"
           loading="lazy"
         />
         <div className="video-play-overlay" aria-hidden="true">
           <div className="play-icon">▶️</div>
         </div>
-        <div className="video-duration">{video.duration}</div>
-        {video.badge && (
-          <div className="video-card-badge">{video.badge}</div>
-        )}
+        {video.duration && <div className="video-duration">{video.duration}</div>}
+        {video.badge && <div className="video-card-badge">{video.badge}</div>}
       </div>
       <div className="video-info">
         <h3 className="video-title">{video.title}</h3>
@@ -31,16 +32,14 @@ export default function VideoCard({ video, index = 0 }) {
           <span>📺</span>
           <span>{video.channel}</span>
         </div>
-        <div className="video-meta-row">
-          <span className="video-views">
-            <span>👁️</span>
-            <span>{video.views} views</span>
-          </span>
-          <span className="video-age">
-            <span>👶</span>
-            <span>Age {video.ageRange}</span>
-          </span>
-        </div>
+        {video.ageRange && (
+          <div className="video-meta-row">
+            <span className="video-age">
+              <span>👶</span>
+              <span>Age {video.ageRange}</span>
+            </span>
+          </div>
+        )}
       </div>
     </Link>
   );

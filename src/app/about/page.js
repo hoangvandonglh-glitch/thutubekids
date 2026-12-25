@@ -1,128 +1,84 @@
 import Link from 'next/link';
+import InfoPage from '@/components/InfoPage';
+import { MONITORED_CHANNELS } from '@/data/channels';
+import { pageMetadata } from '@/lib/seo';
 
-export const metadata = {
-  title: 'About Us — Safe Kids Video Platform',
-  description: 'Learn about thetubekids.com, our mission to provide children with 100% safe, educational, ad-screened video content.',
-  alternates: {
-    canonical: '/about',
-  },
-  openGraph: {
-    title: 'About thetubekids.com — Safe Kids Video Platform',
-    description: 'Learn about our mission to provide children with safe, educational, ad-screened videos.',
-    url: '/about',
-  },
-};
+export const metadata = pageMetadata({
+  title: 'About Us: How This Kids Video Site Works',
+  description:
+    'Thetubekids.com collects songs, stories and learning videos from children’s channels on YouTube and adds notes and activity ideas for parents.',
+  path: '/about',
+});
 
 export default function AboutPage() {
   return (
-    <div className="info-page">
-      {/* Background blobs */}
-      <div className="bg-blob bg-blob-1" aria-hidden="true" />
-      <div className="bg-blob bg-blob-2" aria-hidden="true" />
+    <InfoPage
+      badge="🌟 Welcome to thetubekids.com"
+      title="Where Learning Meets Fun"
+      intro="Thetubekids.com gathers songs, stories and learning videos for young children in one simple place, with ideas for what to do together once the video ends."
+    >
+      <div className="info-grid-2">
+        <div className="info-box-highlight">
+          <div className="info-box-icon">🎯</div>
+          <h2 className="info-box-title">Our Mission</h2>
+          <p className="info-box-desc">
+            A good song or story can start a conversation, a game or a dance. We want to make those videos easy to find, and to give parents and teachers a next step away from the screen.
+          </p>
+        </div>
 
-      {/* Header */}
-      <header className="header">
-        <div className="header-inner">
-          <Link href="/" className="logo-area">
-            <img src="/icon.png" alt="thetubekids.com Logo" className="logo-img" />
-            <div className="logo-text">
-              <span className="logo-title">🌈 thetubekids.com</span>
-              <span className="logo-subtitle">Safe Videos for Kids</span>
-            </div>
+        <div className="info-box-highlight">
+          <div className="info-box-icon">🧩</div>
+          <h2 className="info-box-title">What Makes the Site Different</h2>
+          <p className="info-box-desc">
+            There are no comments, no chat and no accounts. Videos sit on plain pages grouped by topic, and nothing starts playing until someone presses play.
+          </p>
+        </div>
+      </div>
+
+      <div className="info-content-block">
+        <h2 className="info-section-heading">🎬 Where the Videos Come From</h2>
+        <div className="pillars-grid">
+          <div className="pillar-item">
+            <span className="pillar-icon">✍️</span>
+            <h3>Videos With Notes</h3>
+            <p>For these videos we wrote a description, what children can learn from them and an activity for parents. They are listed first in every category.</p>
+          </div>
+
+          <div className="pillar-item">
+            <span className="pillar-icon">🔄</span>
+            <h3>New Uploads</h3>
+            <p>Once a day the site adds recent uploads from a fixed list of children’s channels. This step is automatic, so nobody has watched these videos in advance. Their pages say so.</p>
+          </div>
+
+          <div className="pillar-item">
+            <span className="pillar-icon">▶️</span>
+            <h3>Played by YouTube</h3>
+            <p>All videos belong to their creators and play in YouTube’s embedded player. We do not host or edit them.</p>
+          </div>
+
+          <div className="pillar-item">
+            <span className="pillar-icon">📣</span>
+            <h3>Paid for by Ads</h3>
+            <p>The site may show Google ads. We ask Google to treat every ad request as child-directed and to leave out personalised ads. See our <Link href="/privacy">Privacy Policy</Link>.</p>
+          </div>
+        </div>
+      </div>
+
+      <div className="info-content-block">
+        <h2 className="info-section-heading">📺 Channels We Follow</h2>
+        <p className="info-box-desc">{MONITORED_CHANNELS.map((c) => c.name).join(' • ')}</p>
+      </div>
+
+      <div className="info-callout">
+        <div className="info-callout-icon">💌</div>
+        <div className="info-callout-body">
+          <h3>Have a suggestion or a favorite creator?</h3>
+          <p>Tell us which channel or video your children enjoy, or let us know about something that should not be here.</p>
+          <Link href="/contact" className="info-callout-btn">
+            Contact Us →
           </Link>
-          <div className="header-actions">
-            <Link href="/" className="back-home-btn">
-              🏠 Back to Home
-            </Link>
-          </div>
         </div>
-      </header>
-
-      {/* Main Container */}
-      <main className="info-container">
-        <div className="info-card">
-          <div className="info-hero">
-            <span className="info-hero-badge">🌟 Welcome to thetubekids.com</span>
-            <h1 className="info-title">Where Learning Meets Safe Fun!</h1>
-            <p className="info-subtitle">
-              thetubekids.com was created with a single, heartfelt mission: to give toddlers, preschoolers, and young children a joyful digital haven free from algorithmic rabbit holes, adult interruptions, and inappropriate advertising.
-            </p>
-          </div>
-
-          <div className="info-grid-2">
-            <div className="info-box-highlight">
-              <div className="info-box-icon">🎯</div>
-              <h2 className="info-box-title">Our Mission</h2>
-              <p className="info-box-desc">
-                We believe video entertainment can be profoundly educational and uplifting. Our human curation team screens every single video to ensure wholesome values, kindness, joyful music, and cognitive growth for children aged 0 to 10.
-              </p>
-            </div>
-
-            <div className="info-box-highlight">
-              <div className="info-box-icon">🛡️</div>
-              <h2 className="info-box-title">Why Parents Trust Us</h2>
-              <p className="info-box-desc">
-                Unlike open video platforms where autoplay can steer little eyes into unpredictable content, thetubekids.com maintains strict boundaries. No comments sections, no external ad trackers, and 100% kid-verified channels only.
-              </p>
-            </div>
-          </div>
-
-          <div className="info-content-block">
-            <h2 className="info-section-heading">✨ Our 4 Pillars of Curation</h2>
-            <div className="pillars-grid">
-              <div className="pillar-item">
-                <span className="pillar-icon">👶</span>
-                <h3>Age Appropriateness</h3>
-                <p>Every video is tagged with clear developmental age brackets (0-4, 2-6, 4-10) so parents always know the content fits their child’s stage.</p>
-              </div>
-
-              <div className="pillar-item">
-                <span className="pillar-icon">🧠</span>
-                <h3>Cognitive Value</h3>
-                <p>From alphabet phonics and counting games to earth science and animal habitats, our library fosters genuine curiosity and school readiness.</p>
-              </div>
-
-              <div className="pillar-item">
-                <span className="pillar-icon">💖</span>
-                <h3>Wholesome Emotional Modeling</h3>
-                <p>Content highlighting sharing, kindness, empathy, daily hygiene, and healthy relationships between siblings and parents.</p>
-              </div>
-
-              <div className="pillar-item">
-                <span className="pillar-icon">🚫</span>
-                <h3>Zero Harmful Content</h3>
-                <p>Strict prohibition of scary shock elements, intense violence, commercial hyper-stimulation, and inappropriate adult themes.</p>
-              </div>
-            </div>
-          </div>
-
-          <div className="info-callout">
-            <div className="info-callout-icon">💌</div>
-            <div className="info-callout-body">
-              <h3>Have suggestions or a favorite creator?</h3>
-              <p>We love partnering with educators, animators, and parents around the globe. Get in touch with our team anytime!</p>
-              <Link href="/contact" className="info-callout-btn">
-                Contact Our Team →
-              </Link>
-            </div>
-          </div>
-        </div>
-      </main>
-
-      {/* Footer */}
-      <footer className="footer" style={{ marginTop: '48px' }}>
-        <div className="footer-inner">
-          <div className="footer-bottom">
-            <span className="footer-copy">
-              © 2024 thetubekids.com. All rights reserved. Made with ❤️ for little ones everywhere.
-            </span>
-            <div className="footer-safe-label">
-              <span>🛡️</span>
-              <span>100% Safe &amp; Curated Content</span>
-            </div>
-          </div>
-        </div>
-      </footer>
-    </div>
+      </div>
+    </InfoPage>
   );
 }
