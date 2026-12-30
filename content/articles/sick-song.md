@@ -7,7 +7,7 @@
   "description": "What CoComelon’s Sick Song says, words that help a child tell you where it hurts and a teddy clinic game to play before or after being ill.",
   "h1": "CoComelon’s Sick Song: comfort when a child is unwell",
   "ageRange": "2-5",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "lyricsRights": "protected",
   "videos": [
     {
@@ -17,6 +17,7 @@
   ],
   "related": [
     "/songs/cocomelon",
+    "/songs/doctor-checkup-song",
     "/songs/my-daddy-song-my-mommy-song",
     "/video/this-is-the-way"
   ],

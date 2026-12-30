@@ -62,6 +62,14 @@ Draw a stern face on one paper plate and a sugar-dusted grin on another. Hold up
 
 Sit in a circle and pass a soft toy. Whoever holds it is “Johny” under their own name, and the group asks the questions. A child who does not want to speak can shake or nod.
 
+## Questions parents ask
+
+### Does this song teach children to lie?
+It shows a child being caught in a fib and everyone laughing, so what they take from it depends partly on the chat afterwards. Keep it light: “Johny said no, but his mouth said yes! What could he say next time?” If you would rather skip the fib, sing the tooth-brushing verse above, where the answer is true.
+
+### Is Papa cross with Johny?
+Not in the published words, which end in laughter. If your child looks worried by the questioning voice, make Papa sound puzzled instead of stern.
+
 ## Sources
 
 - [LooLoo Kids: Johny Johny Yes Papa, video and lyrics](https://www.youtube.com/watch?v=F4tHL8reNCs)

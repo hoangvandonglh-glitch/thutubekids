@@ -34,6 +34,21 @@ In Super Simple’s published lyrics, a farmer has a dog called Bingo. The name 
 
 At the end the whole name returns. The challenge is to stay silent for the replaced letters while the beat carries on.
 
+## The pattern at a glance
+
+A star is a silent letter. Copy this onto a big sheet and point along the row as you sing.
+
+| Verse | What you say and what you act |
+|---|---|
+| 1 | B – I – N – G – O |
+| 2 | ★ – I – N – G – O |
+| 3 | ★ – ★ – N – G – O |
+| 4 | ★ – ★ – ★ – G – O |
+| 5 | ★ – ★ – ★ – ★ – O |
+| 6 | ★ – ★ – ★ – ★ – ★ |
+
+If somebody gets lost, go back one row instead of starting again.
+
 ## Make it easier or harder
 
 - **Ages 2 and 3:** clap every time, all the way through. Join in loudly on “Bingo”.

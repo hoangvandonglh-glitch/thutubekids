@@ -62,7 +62,7 @@ The page itself shows the videos and the related links, so the body does not rep
 ## ...
 ```
 
-The body is what comes after the intro: batch 3 needs 380-800 words, batch 5 170-420 words.
+The body is what comes after the intro: batch 3 needs 380-800 words, batch 5 170-420 words, batch 7 170-450 words, batch 8 110-450 words (Shorts, live streams and other thin videos: a short page is better than a padded one).
 Sources are required whenever the body states a fact about history or science.
 The old lyrics box of a page is hidden once it has a file here, so any lyrics belong in the body.
 

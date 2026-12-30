@@ -7,7 +7,7 @@
   "description": "CoComelon’s Peek A Boo song: what it is about, simple peekaboo games for babies and toddlers by age, and safe ways to play without a screen.",
   "h1": "Peek A Boo song: how to play it from baby to toddler",
   "ageRange": "0-3",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "lyricsRights": "protected",
   "videos": [
     {
@@ -46,6 +46,20 @@ Ages are rough. Follow your child, not the clock.
 **Toddlers, 2 to 3.** Swap roles. Your child hides behind a curtain or a cushion, and you search out loud in silly places: “Are you in the teapot? In my shoe?”
 
 **Safety:** never leave a cloth over a baby's face, and avoid plastic bags, long scarves and strings. Keep hiding places away from appliances, chests and anything that can shut or tip.
+
+## Where to fit it into the day
+
+Peekaboo needs no toys, so it slots into jobs you already do.
+
+| When | How | What to say |
+|---|---|---|
+| Getting dressed | pause with the jumper over their head | “Where’s Mia? … There she is!” |
+| Nappy change | hide behind the clean nappy | “Where’s Daddy? … Boo!” |
+| Bath time | cover a duck with a flannel | “Who’s under here?” |
+| Folding washing | hold a towel up in front of your face | “Can you find me?” |
+| Goodbye at the door | step out, step back once, then go | “Bye-bye … hello! Now bye-bye, back after lunch.” |
+
+Keep the pause to about two seconds at first. One round is enough if your baby turns away, and ten is fine if they keep laughing.
 
 ## Make it your own
 

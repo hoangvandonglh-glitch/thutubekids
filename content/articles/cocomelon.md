@@ -7,7 +7,7 @@
   "description": "A CoComelon songs list sorted by moment of the day, family, animals and play, with age suggestions, what each song covers and where to find the words.",
   "h1": "CoComelon Songs by Topic",
   "ageRange": "2-5",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "lyricsRights": "protected",
   "videos": [
     {
@@ -42,7 +42,16 @@ CoComelon is an animated series of children’s songs. It began as a YouTube cha
 | [Bath Song](/video/the-bath-song-cocomelon) | Washing one body part at a time | At bath time |
 | [The Lunch Song](/songs/the-lunch-song) | Foods in a lunch box | Before eating |
 | [Sick Song](/songs/sick-song) | Fever, runny nose, cough and cold | When someone is unwell |
+| [Doctor Checkup Song](/songs/doctor-checkup-song) | What a doctor checks, from height to throat | Before an appointment |
+| [Sippy Cup Song](/songs/sippy-cup-song) | Drinking, and a spill | Learning to use a cup |
 | [Home Sweet Home](/video/home-sweet-home-big-brother-codys-house-tour-cocomelon-nursery-rhymes-kids-songs) | Rooms of a house | Welcoming a baby |
+
+## Food
+
+| Song | What it covers | Try it |
+|---|---|---|
+| [Pasta Song](/songs/pasta-song) | Shapes, sauces and toppings | While cooking |
+| [Ice Cream Song](/songs/ice-cream-song) | Making a cold treat from fruit | On a hot day |
 
 ## Family and friends
 
@@ -67,6 +76,9 @@ CoComelon is an animated series of children’s songs. It began as a YouTube cha
 - [Humpty Dumpty Mix](/video/humpty-dumpty-mix-cocomelon-nursery-rhymes-kids-songs): the old rhyme with a new story
 - [Baa Baa Black Sheep](/video/baa-baa-black-sheep): colours and sharing
 - [Old MacDonald](/video/ol-macdonald-jj-and-bingo-meet-the-farm-animals-cocomelon-nursery-rhymes-kids-songs): names of baby animals
+- [The Ants Go Marching](/songs/the-ants-go-marching) and [Five Little Speckled Frogs](/songs/five-little-speckled-frogs): counting up and counting down
+- [One Potato, Two Potatoes](/songs/one-potato-two-potato): the counting-out rhyme, set in a kitchen
+- [Mary Had a Little Lamb](/songs/mary-had-a-little-lamb), [Where Has My Little Dog Gone?](/songs/where-has-my-little-dog-gone) and [Miss Polly Had a Dolly](/songs/miss-polly-had-a-dolly): short stories in song
 - [Little Moon Song](/songs/little-moon-song): the moon, from JJ’s Animal Time
 - [The Tortoise and the Hare](/stories/the-tortoise-and-the-hare) and [The Country Mouse and the City Mouse](/stories/the-country-mouse-and-the-city-mouse): sung fables
 

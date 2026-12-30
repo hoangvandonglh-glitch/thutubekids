@@ -7,7 +7,7 @@
   "description": "Fifteen English nursery rhymes with first lines, an action for each, a table of ages, themes and early printed dates, and links to full lyrics.",
   "h1": "15 English nursery rhymes with lyrics and actions",
   "ageRange": "0-6",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "lyricsRights": "public-domain",
   "videos": [],
   "related": [
@@ -163,6 +163,12 @@ A pocketful of posies.
 
 Circle and fall. [Versions and meaning](/songs/ring-a-ring-o-roses)
 
+## More old rhymes with their own guide
+
+- [Mary Had a Little Lamb](/songs/mary-had-a-little-lamb): the full American poem from 1830
+- [Oh Where Has My Little Dog Gone](/songs/where-has-my-little-dog-gone): from a comic song of 1864
+- [One Potato, Two Potato](/songs/one-potato-two-potato): for choosing who goes first
+
 ## Questions parents ask
 
 ### Which is the oldest rhyme on this list?
@@ -209,7 +215,7 @@ Ages are our suggestions for joining in, not rules.
 - [Wikipedia: Jack and Jill](https://en.wikipedia.org/wiki/Jack_and_Jill)
 - [Wikipedia: Rock-a-bye Baby](https://en.wikipedia.org/wiki/Rock-a-bye_Baby)
 - [Wikipedia: One, Two, Three, Four, Five](https://en.wikipedia.org/wiki/One,_Two,_Three,_Four,_Five)
-- [Wikipedia: Hot Cross Buns](https://en.wikipedia.org/wiki/Hot_Cross_Buns_(song))
+- [Wikipedia: Hot Cross Buns](https://en.wikipedia.org/wiki/Hot_Cross_Buns_%28song%29)
 - [Wikipedia: Humpty Dumpty](https://en.wikipedia.org/wiki/Humpty_Dumpty)
 - [Wikipedia: Little Bo-Peep](https://en.wikipedia.org/wiki/Little_Bo-Peep)
 - [Wikipedia: Little Miss Muffet](https://en.wikipedia.org/wiki/Little_Miss_Muffet)

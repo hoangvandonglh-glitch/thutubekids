@@ -906,7 +906,7 @@ function enrich(video, curated) {
     learningPoints: notes?.learningPoints || video.learningPoints || [],
     language: notes?.language || (SPANISH_TITLE.test(video.title) ? 'es' : 'en'),
     seconds: meta?.seconds ?? null,
-    duration: meta ? formatDuration(meta.seconds) : null,
+    duration: meta?.seconds ? formatDuration(meta.seconds) : null,
     uploadDate: meta?.uploadDate || video.publishedAt || null,
   };
 }

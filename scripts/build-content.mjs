@@ -70,8 +70,8 @@ function check(doc) {
   if (/^# /m.test(body)) err('body must not have a level-1 heading');
 
   const count = words(body);
-  const min = isVideo ? { 3: 380, 5: 170 }[meta.batch] : meta.kind === 'story' ? 700 : meta.kind === 'hub' ? 550 : 500;
-  const max = isVideo ? { 3: 800, 5: 420 }[meta.batch] : meta.kind === 'story' ? 1100 : 1000;
+  const min = isVideo ? { 3: 380, 5: 170, 7: 170, 8: 110 }[meta.batch] : meta.kind === 'story' ? 700 : meta.kind === 'hub' ? 550 : 500;
+  const max = isVideo ? { 3: 800, 5: 420, 7: 450, 8: 450 }[meta.batch] : meta.kind === 'story' ? 1100 : 1000;
   if (count < min) err(`body has ${count} words (min ${min})`);
   if (count > max) warn(`body has ${count} words (max ${max})`);
 

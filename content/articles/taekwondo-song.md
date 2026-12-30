@@ -7,7 +7,7 @@
   "description": "CoComelon’s Taekwondo Song: the moves it names, what the Korean counting words mean, four safe moves to try at home and when to start classes.",
   "h1": "CoComelon Taekwondo Song: moves and Korean words",
   "ageRange": "3-7",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "lyricsRights": "protected",
   "videos": [
     {
@@ -44,12 +44,16 @@ A repeated message is that training hard and not giving up will take you far. It
 |---|---|
 | hana, dul, set | one, two, three |
 | net, tahsut | four, five |
+| yohsut, ilgop | six, seven |
+| yodol, ahop, yol | eight, nine, ten |
 | charyot | attention |
 | kyung-rae | bow |
 | shijahk | begin |
 | dohbok | uniform |
 
-Spellings differ from school to school, because Korean is written here in English letters. Stanford's taekwondo club spells two “dool”.
+Spellings differ from school to school, because Korean is written here in English letters. Stanford's taekwondo club, our source for the numbers after three, spells two “dool”.
+
+To learn the count, tie each number to a slow punch and add one a day. After ten days you have said the whole count together.
 
 ## Four safe moves at home
 

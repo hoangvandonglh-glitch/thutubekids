@@ -54,17 +54,27 @@ In a group, let each child be one finger and stand up when their family member i
 
 With a child too young for finger control, gently touch each of their fingers as you sing and finish with a tickle on the palm. Stop if they pull their hand away.
 
-## Practise waiting
+## Use it for a short wait
 
-The patience theme in the description fits a queue or a waiting room. Play the whole five-finger round once on one hand and once on the other, and see whether your turn has come by then.
+The patience theme in the description suits a bus stop or a waiting room. Try this without a screen:
+
+1. **Round one:** call each finger in order, thumb to little finger.
+2. **Round two:** other hand, in a whisper.
+3. **Round three:** your child calls a finger out of order, and you have to find it.
+
+Each round takes about a minute, so you can say, “Two more rounds and I think it will be our turn.”
 
 ## Interview the family
 
 Let your child ask three people, in person or on a phone call, “What do you like to do?” Draw each answer on a slip of paper. Then sing the verses again with your own people and hobbies, holding up the matching drawing for each. A shy child can simply hand over the picture while you sing.
 
-## A note on the rhyme
+## Questions parents ask
 
-*Finger Family* has spread widely through children’s videos, with many different wordings. We have not found a reliable record of who wrote it.
+### Which finger is Mommy?
+Usually the index finger, with Daddy as the thumb. There is no official rule, so a family with two mums, one parent or a grandparent at home can give out the fingers as it likes.
+
+### Who wrote Finger Family?
+We have not found a reliable record. It has spread through children’s videos with many different wordings.
 
 ## Sources
 

@@ -69,10 +69,10 @@ Line everyone up with a “drum”. The leader beats slowly and the line walks s
 Start with two that look and sound very different, such as a drum and a flute. Add one at a time once your child can point to the right picture.
 
 ### Why is the piano not with the strings?
-It has strings, but you play it from a keyboard and hammers strike them, so it is usually [classed with keyboard or percussion](https://en.wikipedia.org/wiki/Family_(musical_instruments)).
+It has strings, but you play it from a keyboard and hammers strike them, so it is usually [classed with keyboard or percussion](https://en.wikipedia.org/wiki/Family_%28musical_instruments%29).
 
 ## Sources
 
 - [CoComelon: Musical Instruments Song, video and lyrics](https://www.youtube.com/watch?v=aY_JqmBlsCE)
-- [Wikipedia: instrument families](https://en.wikipedia.org/wiki/Family_(musical_instruments))
+- [Wikipedia: instrument families](https://en.wikipedia.org/wiki/Family_%28musical_instruments%29)
 - [NHS: Baby and toddler safety](https://www.nhs.uk/conditions/baby/first-aid-and-safety/safety/baby-and-toddler-safety/)

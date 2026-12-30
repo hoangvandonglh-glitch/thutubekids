@@ -38,6 +38,10 @@ The tune is the one most children already know, so they can spend their attentio
 
 Draw those seven things on seven cards. After one listen, your child lays them in a row in the order they remember. Sing it again, pointing to each card, and swap any that are out of place. With a 2 year old, use just three cards.
 
+## A calmer way to use it
+
+December can be a lot for small children. Instead of playing the video, sing two verses yourself while you do one festive job: “reindeer” while you put on boots, “tinsel” while you hang something on the tree. Stop there. Tomorrow, pick two different verses.
+
 ## Make your own stop
 
 After the last verse, ask, “Who gets on next?” A grandma knitting, a dog barking, a baker with mince pies or whatever your family eats at this time of year. Sing a verse for each. Families who celebrate differently can swap in their own holiday words.
@@ -51,6 +55,10 @@ Since the lyrics flash red and green, play the movement game: walk like a bus on
 ### Is this a good song for a school concert?
 
 It works well for young groups because the tune needs no teaching and each verse has one clear action. Give each small group one verse and let everyone join for the shout.
+
+### How is it different from the usual song?
+
+The tune and the pattern stay the same. The bus becomes Santa’s, and the verses swap wipers and horns for snow, lights and reindeer. Sing one verse of the ordinary [Wheels on the Bus](/video/wheels-on-the-bus) first, then ask what has changed.
 
 ## Sources
 

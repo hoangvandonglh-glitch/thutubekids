@@ -4,8 +4,8 @@ import { SITE_URL } from '@/lib/seo';
 
 // Update these when the text they describe changes. A `lastmod` that always says
 // "now" teaches search engines to ignore the field.
-const PAGES_UPDATED = '2026-12-25';
-const VIDEO_NOTES_UPDATED = '2026-12-25';
+const PAGES_UPDATED = '2026-12-30';
+const VIDEO_NOTES_UPDATED = '2026-12-30';
 
 function newest(videos) {
   const latest = Math.max(new Date(PAGES_UPDATED).getTime(), ...videos.map(getVideoTimestamp));

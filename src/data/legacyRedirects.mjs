@@ -147,16 +147,10 @@ const legacySlugsByDestination = {
     'diarrhea-song-lyrics-parenthood',
     'peanut-butter-jelly-song',
     'hop-little-bunnies-hop-song',
-    'where-has-my-little-dog-gone',
     'if-i-were-a-duck-super-simple-songs',
     'chubby-cheeks-love-all-help-all',
     'meet-the-bugs-a-fun-song-for-little-learners-abc-kid-tv',
-    'mary-had-a-little-lamb-lyrics',
-    'five-little-speckled-frogs',
-    'good-morning-song-for-kids',
-    'best-good-morning-songs-for-kids-to-start-the-day-brightly',
     'banana-phone-song-a-fun-and-educational-kids',
-    'im-a-little-teapot-lyrics',
     'the-bird-song-adventure-abc-kid-tv',
     'fall-autumn-songs-kids',
     'top-10-most-food-song-for-kids',
@@ -325,10 +319,47 @@ const legacySlugsByDestination = {
   '/songs/haunted-house-song': [
     'cocomelon-haunted-house-song',
   ],
+  '/songs/where-has-my-little-dog-gone': [
+    'where-has-my-little-dog-gone',
+  ],
+  '/songs/mary-had-a-little-lamb': [
+    'mary-had-a-little-lamb-lyrics',
+  ],
+  '/songs/five-little-speckled-frogs': [
+    'five-little-speckled-frogs',
+  ],
+  '/songs/good-morning-songs-for-kids': [
+    'good-morning-song-for-kids',
+    'best-good-morning-songs-for-kids-to-start-the-day-brightly',
+  ],
+  '/songs/im-a-little-teapot': [
+    'im-a-little-teapot-lyrics',
+  ],
+};
+
+// Old posts whose exact address is not listed above, matched by the song name in the slug.
+const legacySongNames = {
+  'ants-go-marching': 'the-ants-go-marching',
+  'pasta-song': 'pasta-song',
+  'speckled-frogs': 'five-little-speckled-frogs',
+  'miss-polly': 'miss-polly-had-a-dolly',
+  'sippy-cup': 'sippy-cup-song',
+  'this-little-light': 'this-little-light-of-mine',
+  'ice-cream-song': 'ice-cream-song',
+  'little-teapot': 'im-a-little-teapot',
+  'little-dog-gone': 'where-has-my-little-dog-gone',
+  'one-potato': 'one-potato-two-potato',
+  'hop-a-little': 'hop-a-little-jump-a-little',
+  'doctor-check': 'doctor-checkup-song',
+  'mary-had-a-little-lamb': 'mary-had-a-little-lamb',
 };
 
 // Evaluated last, so the exact matches above always win.
 const legacyPatterns = [
+  ...Object.entries(legacySongNames).map(([name, slug]) => ({
+    source: `/:slug((?!.*coloring)[^/]*${name}[^/]*)`,
+    destination: `/songs/${slug}`,
+  })),
   { source: '/nursery-rhymes/:path*', destination: '/category/nursery-rhymes' },
   { source: '/short-stories-:rest', destination: '/category/stories' },
   {

@@ -34,6 +34,15 @@ Each stop says to brush all sides. The chorus mentions morning, evening and ever
 
 The song has children spit and rinse. NHS guidance on children’s teeth is to brush at least twice a day for about two minutes with fluoride toothpaste, a smear under age 3 and a pea-sized amount from 3 to 6, with adults brushing or supervising. The NHS also advises spitting out the extra toothpaste and not rinsing straight away, so you might sing the third verse as “spit” and save the water for the brush.
 
+## A two-minute plan using the song’s route
+
+1. **First half-minute:** lower left, then lower right. Say the side out loud.
+2. **Second:** lower front, including the backs of the teeth.
+3. **Third:** upper left, then upper right.
+4. **Last:** upper front, a gentle brush along the gums, then spit.
+
+The NHS suggests a mirror, so your child can see where the brush is, and an egg timer for the two minutes. You can also take turns: your child brushes first, then you “check for bugs” with the brush.
+
 ## Chase the tooth bugs
 
 Your child is the “bug catcher” and you are the bug, a finger puppet hiding on a picture of a mouth. Wherever the song goes, the catcher sweeps. It helps children see that back corners need a visit too.

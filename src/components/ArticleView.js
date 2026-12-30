@@ -45,7 +45,7 @@ function schemas(article) {
       description: article.description,
       thumbnailUrl: [thumbnail(v.id)],
       uploadDate: youtubeMeta[v.id].uploadDate,
-      duration: isoDuration(youtubeMeta[v.id].seconds),
+      ...(youtubeMeta[v.id].seconds ? { duration: isoDuration(youtubeMeta[v.id].seconds) } : {}),
       embedUrl: `https://www.youtube.com/embed/${v.id}`,
     }));
   return [

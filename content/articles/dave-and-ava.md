@@ -7,7 +7,7 @@
   "description": "Who Dave and Ava are and a list of their nursery rhymes by topic: farm, counting, bedtime and movement, plus Spanish videos and a rhyme bag game.",
   "h1": "Dave and Ava Songs by Topic",
   "ageRange": "1-4",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "lyricsRights": "protected",
   "videos": [
     {
@@ -48,6 +48,7 @@ Old traditional means the rhyme was around long before this channel. The others 
 
 - [The Cow Named Lola](/songs/lola-the-cow), with the Spanish words for head and tail
 - [Rock-a-Bye Baby](/songs/rock-a-bye-baby), with full traditional lyrics
+- [Hop a Little, Jump a Little](/songs/hop-a-little-jump-a-little), with moves by age
 - [Five Little Ducks](/video/five-little-ducks)
 - [This Is the Way](/video/this-is-the-way)
 

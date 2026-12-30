@@ -31,6 +31,18 @@
 
 Only the first is listed as a vet episode. This is pretend play, so it shows the idea of the job more than a real clinic.
 
+## So what does a vet do?
+
+| A real vet | In your toy clinic |
+|---|---|
+| examines animals to see how healthy they are | look in ears, count paws |
+| vaccinates against diseases | a pretend jab with a finger, then a pat |
+| treats injuries and sets broken bones | wrap a ribbon round a leg |
+| looks after animals’ teeth | brush a toy crocodile |
+| advises the owners | “He needs rest and fresh water” |
+
+The left column comes from the US Bureau of Labor Statistics. It adds that some vets work in clinics with pets, while others travel to farms to see cows, pigs and sheep. Ask your child which they would choose.
+
 ## Toy clinic
 
 1. **Waiting room:** toys sit in a row.
@@ -43,7 +55,7 @@ Swap roles so your child also gets to be the worried owner.
 
 ## Gentle hands
 
-Practise on the toy how to approach a real animal: ask the owner first, hold out a hand, stroke softly, and leave a sleeping or eating pet alone.
+Practise on a toy dog first. The animal charity PDSA advises children to ask the owner, stay calm and let the dog come to them. Stroke the back or chest for a couple of seconds, not the head or face, and do not hug. An adult should always be close by, even with your own pet. Leave a sleeping or eating animal alone.
 
 ## Questions parents ask
 
@@ -53,4 +65,6 @@ It can give your child some words for the visit. Say simply what will happen, an
 
 ## Sources
 
+- [US Bureau of Labor Statistics: Veterinarians](https://www.bls.gov/ooh/healthcare/veterinarians.htm)
+- [PDSA: Children and dogs](https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/children-and-dogs)
 - [Meekah - Educational Videos for Kids: official video and description](https://www.youtube.com/watch?v=OH0sK7jQ0DQ)

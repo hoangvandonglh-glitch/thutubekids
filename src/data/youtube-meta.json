@@ -402,5 +402,631 @@
   "93Au6JW2eg4": {
     "uploadDate": "2022-04-30T03:16:50-07:00",
     "seconds": 15
+  },
+  "sM4IF7ZaKxo": {
+    "uploadDate": "2019-02-19T00:00:04-08:00",
+    "seconds": 164
+  },
+  "TtX8yVEF0-w": {
+    "uploadDate": "2016-10-13T08:30:00-07:00",
+    "seconds": 182
+  },
+  "VQTVrxj4l6o": {
+    "uploadDate": "2018-09-11T00:00:02-07:00",
+    "seconds": 192
+  },
+  "CuI_p7a9VGs": {
+    "uploadDate": "2016-01-27T22:40:06-08:00",
+    "seconds": 156
+  },
+  "K53J44ioDxI": {
+    "uploadDate": "2024-04-15T07:00:14-07:00",
+    "seconds": 110
+  },
+  "1Ziku4FLka4": {
+    "uploadDate": "2012-05-11T15:39:22-07:00",
+    "seconds": 56
+  },
+  "zwFEN1z8Xag": {
+    "uploadDate": "2026-10-20T00:00:07-07:00",
+    "seconds": 173
+  },
+  "aSbs3edLFRk": {
+    "uploadDate": "2019-08-06T01:41:38-07:00",
+    "seconds": 218
+  },
+  "2dkIxnzG-V0": {
+    "uploadDate": "2021-08-12T00:30:00-07:00",
+    "seconds": 175
+  },
+  "dubGUIsiSZU": {
+    "uploadDate": "2015-11-27T09:00:01-08:00",
+    "seconds": 91
+  },
+  "aTrtKikAW6E": {
+    "uploadDate": "2018-03-20T00:00:00-07:00",
+    "seconds": 185
+  },
+  "L3sE6iFJc9s": {
+    "uploadDate": "2022-03-15T01:00:12-07:00",
+    "seconds": 182
+  },
+  "cKv5z9eHcWk": {
+    "uploadDate": "2016-11-08T00:10:54-08:00",
+    "seconds": 98
+  },
+  "YWTGTWnxR2k": {
+    "uploadDate": "2018-11-06T00:00:02-08:00",
+    "seconds": 202
+  },
+  "efMHLkyb7ho": {
+    "uploadDate": "2014-03-27T05:00:02-07:00",
+    "seconds": 97
+  },
+  "Kq2FCNTQmSI": {
+    "uploadDate": "2022-04-12T00:03:34-07:00",
+    "seconds": 198
+  },
+  "VEwZ_oSYPj0": {
+    "uploadDate": "2025-12-16T00:00:44-08:00",
+    "seconds": 165
+  },
+  "QPwEZ8Vv2YQ": {
+    "uploadDate": "2019-04-30T00:00:05-07:00",
+    "seconds": 256
+  },
+  "i1_UzlOOZOo": {
+    "uploadDate": "2013-12-13T13:17:47-08:00",
+    "seconds": 179
+  },
+  "UlAgL5fWNOw": {
+    "uploadDate": "2018-09-04T00:00:02-07:00",
+    "seconds": 174
+  },
+  "84wYUopELoI": {
+    "uploadDate": "2026-06-24T00:00:19-07:00",
+    "seconds": 221
+  },
+  "LuJe0ad1Ygk": {
+    "uploadDate": "2026-09-24T07:00:32-07:00",
+    "seconds": 134
+  },
+  "iHP8FGwzjJg": {
+    "uploadDate": "2026-08-27T07:00:24-07:00",
+    "seconds": 153
+  },
+  "ZiOSzuXjDD0": {
+    "uploadDate": "2020-12-02T06:00:41-08:00",
+    "seconds": 294
+  },
+  "YaFSwBg1qvg": {
+    "uploadDate": "2026-08-13T07:00:02-07:00",
+    "seconds": 185
+  },
+  "lGCLpg82QDU": {
+    "uploadDate": "2026-12-17T07:00:39-08:00",
+    "seconds": 3299
+  },
+  "swaVJzdogkI": {
+    "uploadDate": "2026-11-03T15:00:06-08:00",
+    "seconds": 350
+  },
+  "a8GkqXvBOHQ": {
+    "uploadDate": "2026-11-05T15:00:19-08:00",
+    "seconds": 261
+  },
+  "BigjjP2FLSk": {
+    "uploadDate": "2026-11-14T15:00:16-08:00",
+    "seconds": 404
+  },
+  "lBk_JIWTfFA": {
+    "uploadDate": "2026-11-26T15:00:00-08:00",
+    "seconds": 204
+  },
+  "wsw3t0bKmgs": {
+    "uploadDate": "2026-11-12T15:00:06-08:00",
+    "seconds": 617
+  },
+  "60c6giYsFPA": {
+    "uploadDate": "2026-12-01T15:00:21-08:00",
+    "seconds": 2776
+  },
+  "bysdptuYae8": {
+    "uploadDate": "2026-12-12T15:00:30-08:00",
+    "seconds": 1964
+  },
+  "A4ozLOEvZfY": {
+    "uploadDate": "2026-11-02T03:00:12-08:00",
+    "seconds": 180
+  },
+  "4gaoXK6oYX8": {
+    "uploadDate": "2026-10-29T07:00:11-07:00",
+    "seconds": 10754
+  },
+  "CB7T6Ir-HQo": {
+    "uploadDate": "2026-10-26T07:55:23-07:00",
+    "seconds": 3573
+  },
+  "NMkaOIMHA44": {
+    "uploadDate": "2026-11-05T06:23:06-08:00",
+    "seconds": 10602
+  },
+  "6zjgoGE9XH4": {
+    "uploadDate": "2026-11-07T08:42:05-08:00",
+    "seconds": 871
+  },
+  "sFImcV_OsC0": {
+    "uploadDate": "2026-11-12T08:01:20-08:00",
+    "seconds": 10740
+  },
+  "9jKiQUb6D8s": {
+    "uploadDate": "2026-11-14T02:00:03-08:00",
+    "seconds": 183
+  },
+  "Ap9PgYY2aGE": {
+    "uploadDate": "2026-11-19T02:00:31-08:00",
+    "seconds": 10726
+  },
+  "CfqeAZLRy30": {
+    "uploadDate": "2026-11-21T02:00:09-08:00",
+    "seconds": 903
+  },
+  "ZMerzz1ps6o": {
+    "uploadDate": "2026-11-23T02:00:30-08:00",
+    "seconds": 3683
+  },
+  "uIoGeIaM9Q4": {
+    "uploadDate": "2026-11-26T02:00:00-08:00",
+    "seconds": 10458
+  },
+  "nvdEJWYk5ZU": {
+    "uploadDate": "2026-12-03T09:28:37-08:00",
+    "seconds": 10658
+  },
+  "PqOVnfFXLmg": {
+    "uploadDate": "2026-12-07T07:49:16-08:00",
+    "seconds": 3415
+  },
+  "wsUl37rteyI": {
+    "uploadDate": "2026-12-12T02:00:03-08:00",
+    "seconds": 690
+  },
+  "JdiOR9FLTB8": {
+    "uploadDate": "2026-12-13T02:00:17-08:00",
+    "seconds": 37
+  },
+  "CnnKD-C1sKE": {
+    "uploadDate": "2026-12-19T02:00:15-08:00",
+    "seconds": 889
+  },
+  "9A-Z7hCFDkU": {
+    "uploadDate": "2026-12-21T02:49:32-08:00",
+    "seconds": 3450
+  },
+  "4sEuhy335Vg": {
+    "uploadDate": "2026-10-08T04:45:07-07:00",
+    "seconds": 94
+  },
+  "tov5C9rC-lo": {
+    "uploadDate": "2026-10-02T00:00:29-07:00",
+    "seconds": 3426
+  },
+  "6hebh43YDIc": {
+    "uploadDate": "2026-11-27T23:00:21-08:00",
+    "seconds": 1467
+  },
+  "9-znbwPcWpQ": {
+    "uploadDate": "2026-11-12T23:00:24-08:00",
+    "seconds": 1421
+  },
+  "jKxIHF74HF4": {
+    "uploadDate": "2026-11-10T00:00:03-08:00",
+    "seconds": 164
+  },
+  "errlt2XtceI": {
+    "uploadDate": "2026-11-12T00:00:22-08:00",
+    "seconds": 355
+  },
+  "fUexCd2jzdU": {
+    "uploadDate": "2026-12-01T00:00:14-08:00",
+    "seconds": 161
+  },
+  "5KypjrobRE0": {
+    "uploadDate": "2026-12-22T04:41:37-08:00",
+    "seconds": 196
+  },
+  "-B1IVXRVPeQ": {
+    "uploadDate": "2026-11-06T04:31:45-08:00",
+    "seconds": 24
+  },
+  "HfzqEkSwBDw": {
+    "uploadDate": "2026-11-13T06:08:51-08:00",
+    "seconds": 48
+  },
+  "dAgWf9nrnQ4": {
+    "uploadDate": "2026-11-20T05:36:47-08:00",
+    "seconds": 33
+  },
+  "owfoinY3tGw": {
+    "uploadDate": "2026-11-24T05:32:36-08:00",
+    "seconds": 1761
+  },
+  "CDxU9oHKImM": {
+    "uploadDate": "2025-08-12T23:10:22+00:00"
+  },
+  "wYf2RAHzMz8": {
+    "uploadDate": "2025-03-27T11:30:41+00:00"
+  },
+  "Wmu1rSkETvA": {
+    "uploadDate": "2025-02-07T10:30:13+00:00"
+  },
+  "Xuv_w3gQgsA": {
+    "uploadDate": "2025-01-04T04:30:13+00:00"
+  },
+  "3vLovVaSnjc": {
+    "uploadDate": "2024-11-28T11:30:03+00:00"
+  },
+  "5FZbizEjIKc": {
+    "uploadDate": "2024-12-05T11:30:04+00:00"
+  },
+  "JONxwq-9QaY": {
+    "uploadDate": "2024-12-30T08:30:06+00:00"
+  },
+  "-xn-JDLW9CE": {
+    "uploadDate": "2024-12-28T04:30:00+00:00"
+  },
+  "F3npiDJ2J74": {
+    "uploadDate": "2024-12-17T11:30:09+00:00"
+  },
+  "8weifXOv8_I": {
+    "uploadDate": "2024-11-21T11:30:03+00:00"
+  },
+  "fMhDg7SB_sw": {
+    "uploadDate": "2024-10-25T11:30:32+00:00"
+  },
+  "HR778oTj574": {
+    "uploadDate": "2024-08-16T12:30:13+00:00"
+  },
+  "AyNk2G3F1Qo": {
+    "uploadDate": "2024-05-16T11:30:04+00:00"
+  },
+  "lrNDiuBrElU": {
+    "uploadDate": "2024-06-13T12:30:29+00:00"
+  },
+  "J-iQdnXxkUE": {
+    "uploadDate": "2024-09-20T11:45:03+00:00"
+  },
+  "GzIObE7uR8Q": {
+    "uploadDate": "2026-09-17T14:00:36+00:00"
+  },
+  "FiNRe0GKVrg": {
+    "uploadDate": "2024-07-16T10:30:05+00:00"
+  },
+  "7ukg9H4NP5I": {
+    "uploadDate": "2026-11-26T20:04:26+00:00"
+  },
+  "Olu1icPn2tk": {
+    "uploadDate": "2026-11-19T12:00:22+00:00"
+  },
+  "pWshTtkDmYA": {
+    "uploadDate": "2026-11-26T20:06:13+00:00"
+  },
+  "OxqQKDxPyRI": {
+    "uploadDate": "2026-12-07T12:00:39+00:00"
+  },
+  "XilpQZyjZVA": {
+    "uploadDate": "2026-12-22T12:00:34+00:00"
+  },
+  "-Clso8l93WU": {
+    "uploadDate": "2026-12-02T04:17:04+00:00"
+  },
+  "X-95mg4mKfA": {
+    "uploadDate": "2026-12-11T04:12:11+00:00"
+  },
+  "QGCB2NKF7Bg": {
+    "uploadDate": "2025-11-17T13:00:52+00:00"
+  },
+  "-1Q0EzsXabk": {
+    "uploadDate": "2026-10-28T05:19:23+00:00"
+  },
+  "Rp-yk33lsFU": {
+    "uploadDate": "2026-10-23T09:17:52+00:00"
+  },
+  "ELOtprFQqB8": {
+    "uploadDate": "2026-10-24T03:49:25+00:00"
+  },
+  "iB2JoKjhOGE": {
+    "uploadDate": "2026-09-08T13:15:31+00:00"
+  },
+  "gTBHLpj5RN8": {
+    "uploadDate": "2026-11-07T08:36:57+00:00"
+  },
+  "faHT1WIpsjE": {
+    "uploadDate": "2026-11-18T23:00:30+00:00"
+  },
+  "zcss_4cS-EM": {
+    "uploadDate": "2026-11-22T23:00:14+00:00"
+  },
+  "TU8u8VkZfyU": {
+    "uploadDate": "2026-11-25T23:00:16+00:00"
+  },
+  "CiL2-BiwMao": {
+    "uploadDate": "2026-11-27T14:27:21+00:00"
+  },
+  "6hdBeZCuYTk": {
+    "uploadDate": "2026-11-29T23:00:04+00:00"
+  },
+  "jO7jqVcWP54": {
+    "uploadDate": "2026-11-29T10:38:33+00:00"
+  },
+  "izTvqtmRTpo": {
+    "uploadDate": "2026-12-02T23:00:36+00:00"
+  },
+  "dExo9Y_sRc4": {
+    "uploadDate": "2026-12-01T10:00:08+00:00"
+  },
+  "4CYAzKLuB7w": {
+    "uploadDate": "2026-12-03T07:00:12+00:00"
+  },
+  "0ClJ-SW2YTA": {
+    "uploadDate": "2026-12-06T13:00:31+00:00"
+  },
+  "1Gjt0qCoDVQ": {
+    "uploadDate": "2026-12-05T07:00:17+00:00"
+  },
+  "qrGdB4f6SuU": {
+    "uploadDate": "2026-12-04T10:34:11+00:00"
+  },
+  "M3H0rzgjN_o": {
+    "uploadDate": "2026-12-06T23:00:26+00:00"
+  },
+  "QIieEvRRtNg": {
+    "uploadDate": "2026-12-07T07:00:38+00:00"
+  },
+  "bHss99dPEzQ": {
+    "uploadDate": "2026-12-07T13:00:32+00:00"
+  },
+  "8FzCmcDw-DY": {
+    "uploadDate": "2026-12-06T17:29:21+00:00"
+  },
+  "5NyQrxD7QyI": {
+    "uploadDate": "2026-12-09T07:00:02+00:00"
+  },
+  "6a_omrmlV_w": {
+    "uploadDate": "2026-12-09T23:00:23+00:00"
+  },
+  "gZ9LXH5EuhE": {
+    "uploadDate": "2026-12-09T13:00:13+00:00"
+  },
+  "Y_ZZGkrlQ90": {
+    "uploadDate": "2026-12-11T07:00:38+00:00"
+  },
+  "CJHF6y9r-Ac": {
+    "uploadDate": "2026-12-08T10:00:28+00:00"
+  },
+  "vGjigNyA-4A": {
+    "uploadDate": "2026-12-13T13:00:21+00:00"
+  },
+  "xlGv9ME4IzA": {
+    "uploadDate": "2026-12-13T07:00:10+00:00"
+  },
+  "YyrZ7It34qI": {
+    "uploadDate": "2026-12-11T10:00:06+00:00"
+  },
+  "bngVAy_rAek": {
+    "uploadDate": "2026-12-11T13:00:22+00:00"
+  },
+  "ZuwFSKpJtco": {
+    "uploadDate": "2026-12-13T23:00:37+00:00"
+  },
+  "JutErEXMZrU": {
+    "uploadDate": "2026-12-15T10:00:22+00:00"
+  },
+  "gZrjp4PgM7Q": {
+    "uploadDate": "2026-12-14T13:00:37+00:00"
+  },
+  "SDiJ40lCPgw": {
+    "uploadDate": "2026-12-15T07:00:13+00:00"
+  },
+  "OsyiO-NQmAI": {
+    "uploadDate": "2026-12-16T23:00:03+00:00"
+  },
+  "1wDZK6qg9Jg": {
+    "uploadDate": "2026-12-16T13:00:02+00:00"
+  },
+  "BNAxNUaX-Gw": {
+    "uploadDate": "2026-12-19T07:00:36+00:00"
+  },
+  "ZJojru0oolQ": {
+    "uploadDate": "2026-12-18T08:00:15+00:00"
+  },
+  "68Yex6mrTJ0": {
+    "uploadDate": "2026-12-17T07:00:35+00:00"
+  },
+  "9u2kQ39inHM": {
+    "uploadDate": "2026-12-18T16:52:11+00:00"
+  },
+  "o7m71gcCsNE": {
+    "uploadDate": "2026-12-20T10:00:08+00:00"
+  },
+  "murtGW91e7g": {
+    "uploadDate": "2026-12-21T07:00:11+00:00"
+  },
+  "eP34ly9uu6k": {
+    "uploadDate": "2026-12-20T08:00:27+00:00"
+  },
+  "MZHRshEd65s": {
+    "uploadDate": "2026-12-20T23:00:25+00:00"
+  },
+  "wPiBEgkYP08": {
+    "uploadDate": "2026-12-23T08:00:24+00:00"
+  },
+  "nAQmQEjYSH8": {
+    "uploadDate": "2026-12-23T07:00:32+00:00"
+  },
+  "igeq2D13CSw": {
+    "uploadDate": "2026-12-23T23:00:23+00:00"
+  },
+  "JDn7CkWw3zc": {
+    "uploadDate": "2026-12-21T08:00:08+00:00"
+  },
+  "2kCw8gHIXzk": {
+    "uploadDate": "2026-12-22T10:00:13+00:00"
+  },
+  "fPKdk1YDpLQ": {
+    "uploadDate": "2026-11-10T13:05:08+00:00"
+  },
+  "NdiYz20K27Q": {
+    "uploadDate": "2026-12-08T08:00:21+00:00"
+  },
+  "0kUNUHrecLc": {
+    "uploadDate": "2026-12-12T08:00:37+00:00"
+  },
+  "aFWYqSKyiK8": {
+    "uploadDate": "2026-12-15T08:00:27+00:00"
+  },
+  "s-UcsRBxv1Q": {
+    "uploadDate": "2026-11-17T13:23:22+00:00"
+  },
+  "be8STh12__0": {
+    "uploadDate": "2026-12-10T08:00:37+00:00"
+  },
+  "fUvXqs9DhLM": {
+    "uploadDate": "2026-12-19T08:00:29+00:00"
+  },
+  "QN_rSyChH5g": {
+    "uploadDate": "2026-10-30T07:00:24+00:00"
+  },
+  "SSvtEpc9oFA": {
+    "uploadDate": "2023-12-22T16:00:27+00:00"
+  },
+  "16LdAdVN0q0": {
+    "uploadDate": "2026-11-19T15:00:08+00:00"
+  },
+  "nEpj33Wq_tY": {
+    "uploadDate": "2026-11-27T13:24:16+00:00"
+  },
+  "20TG_xMP42E": {
+    "uploadDate": "2026-11-26T11:30:05+00:00"
+  },
+  "DIKr6okFA4c": {
+    "uploadDate": "2026-12-04T07:00:13+00:00"
+  },
+  "yOA0_wnRv4E": {
+    "uploadDate": "2026-12-04T13:00:15+00:00"
+  },
+  "kyZHoIjFxfE": {
+    "uploadDate": "2026-11-28T10:00:34+00:00"
+  },
+  "MwzWp6mN9lk": {
+    "uploadDate": "2026-11-30T07:00:35+00:00"
+  },
+  "U-WiADtLvYo": {
+    "uploadDate": "2026-12-03T23:00:27+00:00"
+  },
+  "OBSZ9B1jA6k": {
+    "uploadDate": "2026-12-05T14:10:11+00:00"
+  },
+  "MpbmjRHoFOI": {
+    "uploadDate": "2026-12-05T23:00:00+00:00"
+  },
+  "f7V-r6VrOl8": {
+    "uploadDate": "2026-12-08T13:38:42+00:00"
+  },
+  "njpojWnTzhE": {
+    "uploadDate": "2026-12-08T23:00:27+00:00"
+  },
+  "c6QfuXumPBo": {
+    "uploadDate": "2026-12-06T07:00:02+00:00"
+  },
+  "8YvWCyNOWSA": {
+    "uploadDate": "2026-12-08T07:00:00+00:00"
+  },
+  "re8917hkZ4Q": {
+    "uploadDate": "2026-12-09T12:00:29+00:00"
+  },
+  "EKJ5zXu3olU": {
+    "uploadDate": "2026-12-12T07:00:24+00:00"
+  },
+  "yb7yBf8foBI": {
+    "uploadDate": "2026-12-10T15:50:01+00:00"
+  },
+  "Su2QuUN8OVw": {
+    "uploadDate": "2026-12-10T23:00:00+00:00"
+  },
+  "TKqYVKZMYjU": {
+    "uploadDate": "2026-12-10T07:00:19+00:00"
+  },
+  "_i8tNn41mnA": {
+    "uploadDate": "2026-12-11T13:47:34+00:00"
+  },
+  "Nk6YOd9eWUo": {
+    "uploadDate": "2026-12-15T23:00:12+00:00"
+  },
+  "3XYAhkVS1Bk": {
+    "uploadDate": "2026-12-17T23:00:00+00:00"
+  },
+  "SN2ZJC-1tiI": {
+    "uploadDate": "2026-12-18T07:00:03+00:00"
+  },
+  "uKWKDrmHVaw": {
+    "uploadDate": "2026-12-15T13:16:48+00:00"
+  },
+  "yRuEpKEaR6Q": {
+    "uploadDate": "2026-12-18T13:46:03+00:00"
+  },
+  "4uOCMgU-Lhk": {
+    "uploadDate": "2026-12-17T16:13:03+00:00"
+  },
+  "Ij8vQI-nuFg": {
+    "uploadDate": "2026-12-22T23:00:24+00:00"
+  },
+  "YTPPCbDHBu4": {
+    "uploadDate": "2026-12-18T09:59:08+00:00"
+  },
+  "KrrXOagVQ9M": {
+    "uploadDate": "2026-12-22T13:10:34+00:00"
+  },
+  "Mm_NJ80dIt0": {
+    "uploadDate": "2026-12-19T23:00:26+00:00"
+  },
+  "3B8qv37WayA": {
+    "uploadDate": "2026-10-03T00:00:15+00:00"
+  },
+  "Ne-ZcF58px4": {
+    "uploadDate": "2026-10-08T14:00:23+00:00"
+  },
+  "cxkphc7QSdY": {
+    "uploadDate": "2026-10-30T13:47:10+00:00"
+  },
+  "oSQRy7R8Vr8": {
+    "uploadDate": "2026-10-27T13:55:06+00:00"
+  },
+  "HFfvtwx26wg": {
+    "uploadDate": "2023-10-18T16:31:35+00:00"
+  },
+  "QEIyC18F94w": {
+    "uploadDate": "2026-10-20T12:38:42+00:00"
+  },
+  "SR0jDukk49w": {
+    "uploadDate": "2026-10-21T12:35:19+00:00"
+  },
+  "ZAsRpTN3RtU": {
+    "uploadDate": "2026-10-23T12:08:10+00:00"
+  },
+  "gRaLPr2_UqE": {
+    "uploadDate": "2019-10-07T18:49:17+00:00"
+  },
+  "HhvDnekOFgA": {
+    "uploadDate": "2026-10-12T12:26:47+00:00"
+  },
+  "euhOlxB9gBc": {
+    "uploadDate": "2026-10-13T12:07:16+00:00"
+  },
+  "YjXdYUY1Aj8": {
+    "uploadDate": "2026-10-06T12:31:08+00:00"
+  },
+  "lXGOZSOrhe8": {
+    "uploadDate": "2026-10-02T12:09:25+00:00"
   }
 }

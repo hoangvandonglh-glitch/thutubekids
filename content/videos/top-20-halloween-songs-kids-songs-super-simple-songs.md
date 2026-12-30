@@ -47,6 +47,18 @@ The times come from the video’s description.
 | 44:31 | Down By The Spooky Bay |
 | 47:02 | Knock Knock Trick Or Treat |
 
+## Short sets instead of the full 52 minutes
+
+Pick by the time you have. We chose these from the titles and start times, so check any song that is new to you.
+
+| You want | Play | About |
+|---|---|---|
+| One quick song for age 2 | Peekaboo Halloween, 18:47 | 1½ minutes |
+| Practice before going out | This Is The Way We Trick Or Treat, 3:10 | 2 minutes |
+| Feelings and faces | Can You Make A Happy Face?, 37:37 | 2 minutes |
+| Letters | ABC Boo, 29:40 | 3 minutes |
+| Counting for ages 4 to 6 | 10 Monsters In The Bed, 41:59 | 2½ minutes |
+
 ## For a child who is easily scared
 
 Titles with words such as *spooky*, *creepy* or *monsters* may be worth previewing on your own. *Can You Make A Happy Face?*, *One For You One For Me* and *Five Little Pumpkins* sound like gentler places to start, though you know your child best.
